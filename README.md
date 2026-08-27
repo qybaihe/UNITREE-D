@@ -7,6 +7,7 @@
 | 普通行走 | `unitree_rl_lab` 的 G1 29DoF velocity policy，前进指令 `0.35 m/s` | 已在现有 Linux 基线上实测 |
 | 高速行走 | `unitree_rl_mjlab` 的 G1 29DoF velocity policy，前进指令 `0.70 m/s` | 已实测；不能称为跑步 |
 | 上台阶 | 同一官方 velocity policy + 本项目定义的四级 MuJoCo 台阶 | 已实测；不是官方“台阶专用策略” |
+| 下台阶 | `unitree_rl_lab` velocity policy + 本项目定义的四级下降场景，`0.35 m/s` | 已实测；吊带释放后完成 14 cm 下降 |
 | 跳舞 | `unitree_rl_mjlab` 提交的 `dance1_subject2` policy/motion | 已实测 |
 | 挥手/打招呼 | 不实现 | 筛选范围内没有独立官方资产，遵守“不自制”约束 |
 
@@ -44,7 +45,7 @@
 - 所有 Git 仓库都必须 checkout 到文档中的完整 40 位提交，不跟随 `main` 漂移。
 - 只需要部署端 C++ 推理；官方策略已经提交，不需要训练，不需要 Isaac Sim/Isaac Lab/MJLab Python 环境。
 - `unitree_rl_gym` 的已提交 G1 策略只有 12 个动作维度，不满足完整 29DoF，因此排除。
-- 台阶能力要如实表述为“官方通用行走策略在本地台阶场景上的复现”。
+- 上下台阶能力都要如实表述为“官方通用行走策略在本地台阶场景上的复现”。
 - `0.70 m/s` 实测没有出现双脚同时离地的腾空相，只能表述为高速行走。
 - 自动状态切换只能在显式 `--simulation-only --network lo --domain-id 1` 时启用。
 - 不读取、不复制、不提交任何 `local_unix.txt`、`*_unix.txt` 或 `.env` 文件。
