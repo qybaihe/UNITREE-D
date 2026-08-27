@@ -1,0 +1,14 @@
+# Local credentials and private environment files must never enter this repo.
+local_unix.txt
+*_unix.txt
+.env
+.env.*
+!.env.example
+
+# Runtime/build outputs belong on the target machine, not in the handoff repo.
+logs/
+workspace/
+build/
+**/build/
+.DS_Store
+

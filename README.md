@@ -1,0 +1,48 @@
+# 宇树 G1 29DoF MuJoCo：macOS 复现交接文档
+
+这个仓库当前**有意只交付文档**，不包含一键安装器、账号密码、编译产物或复制出来的第三方仓库。目标是让另一台 Mac 上的 AI 不再重新调研选型，直接按固定版本完成大众款 G1 的完整仿真流：
+
+| 能力 | 最终实现 | 定性 |
+|---|---|---|
+| 普通行走 | `unitree_rl_lab` 的 G1 29DoF velocity policy，前进指令 `0.35 m/s` | 已在现有 Linux 基线上实测 |
+| 高速行走 | `unitree_rl_mjlab` 的 G1 29DoF velocity policy，前进指令 `0.70 m/s` | 已实测；不能称为跑步 |
+| 上台阶 | 同一官方 velocity policy + 本项目定义的四级 MuJoCo 台阶 | 已实测；不是官方“台阶专用策略” |
+| 跳舞 | `unitree_rl_mjlab` 提交的 `dance1_subject2` policy/motion | 已实测 |
+| 挥手/打招呼 | 不实现 | 筛选范围内没有独立官方资产，遵守“不自制”约束 |
+
+机器人必须使用 `g1_29dof.xml`：双腿 12 + 腰 3 + 双臂 14 = 29 个机身执行关节，不包含灵巧手或任何手指自由度。
+
+## 已确定的 Mac 技术路线
+
+不要尝试直接在 Darwin/macOS 上链接整套控制器。MuJoCo 自身有 macOS 通用版，但固定版本的 `unitree_sdk2` 只随仓库提供 Linux ELF 格式的 SDK/DDS 库，控制器也依赖 Linux ONNX Runtime。主路线固定为：
+
+1. Mac 安装 Docker Desktop。
+2. 使用与 Mac CPU 同架构的 Ubuntu 22.04 容器：Apple Silicon 用 `linux/arm64`，Intel 用 `linux/amd64`。
+3. 仿真器与控制器在**同一个容器**内通过 `lo`、DDS domain `1` 通信。
+4. MuJoCo 使用 Mesa 软件 OpenGL；Xvfb 提供虚拟显示，noVNC 把画面仅映射到 Mac 的 `127.0.0.1:6080`。
+5. 不接真实机器人网卡，不启用 host networking，不安装 CUDA/Isaac Lab/ROS。
+
+这条路线同时覆盖 M 系列和 Intel Mac，也避免在 Apple Silicon 上模拟 x86 容器。
+
+## 阅读顺序
+
+请让目标 Mac 上的 AI 按以下顺序完整阅读，再开始改动：
+
+1. [已验证基线、仓库与文件校验](docs/00_verified_baseline.md)
+2. [macOS 容器架构和从零环境准备](docs/01_macos_environment.md)
+3. [官方仓库下载、依赖与编译顺序](docs/02_build_from_source.md)
+4. [逐仓库、逐文件源码改造规格](docs/03_source_change_spec.md)
+5. [手动运行、验收和故障排查](docs/04_run_acceptance_troubleshooting.md)
+6. [给目标 Mac AI 的执行清单](docs/AI_HANDOFF.md)
+
+## 重要边界
+
+- 所有 Git 仓库都必须 checkout 到文档中的完整 40 位提交，不跟随 `main` 漂移。
+- 只需要部署端 C++ 推理；官方策略已经提交，不需要训练，不需要 Isaac Sim/Isaac Lab/MJLab Python 环境。
+- `unitree_rl_gym` 的已提交 G1 策略只有 12 个动作维度，不满足完整 29DoF，因此排除。
+- 台阶能力要如实表述为“官方通用行走策略在本地台阶场景上的复现”。
+- `0.70 m/s` 实测没有出现双脚同时离地的腾空相，只能表述为高速行走。
+- 自动状态切换只能在显式 `--simulation-only --network lo --domain-id 1` 时启用。
+- 不读取、不复制、不提交任何 `local_unix.txt`、`*_unix.txt` 或 `.env` 文件。
+- 本仓库当前不负责推送远端；由用户审阅后自行提交和推送。
+
