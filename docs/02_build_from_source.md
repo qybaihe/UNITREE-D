@@ -194,7 +194,7 @@ git -C /workspace/unitree_rl_lab diff --check
 git -C /workspace/unitree_rl_mjlab diff --check
 ```
 
-三条命令都应该静默成功。不要修改 ONNX、NPZ、官方 `g1_29dof.xml` 或网格文件；新建的只有台阶 scene，其他改动应仅限规格文档列出的 C++/CMake/YAML 文件。
+三条命令都应该静默成功。不要修改 ONNX、NPZ、官方 `g1_29dof.xml` 或网格文件；新建的只有上下台阶两个 scene，其他改动应仅限规格文档列出的 C++/CMake/YAML 文件。
 
 ## 7. 编译并安装 `unitree_sdk2`
 
@@ -266,7 +266,7 @@ cmake --build /workspace/unitree_mujoco/simulate/build --parallel "$(nproc)"
 /workspace/unitree_mujoco/simulate/build/unitree_mujoco
 ```
 
-## 9. 编译普通行走控制器 `unitree_rl_lab`
+## 9. 编译普通行走/下台阶控制器 `unitree_rl_lab`
 
 ```bash
 cmake \

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.unitree.example/schemas/g1-sandtable-telemetry-v1.json",
+  "title": "G1-EDU Sandtable Telemetry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "seq",
+    "robotTimeNs",
+    "serverTimeNs",
+    "source",
+    "pose",
+    "velocity",
+    "joints",
+    "fsm",
+    "localization",
+    "phase"
+  ],
+  "properties": {
+    "schema": {"const": 1},
+    "seq": {"type": "integer", "minimum": 0},
+    "robotTimeNs": {"type": "integer", "minimum": 0},
+    "serverTimeNs": {"type": "integer", "minimum": 0},
+    "source": {
+      "type": "string",
+      "enum": ["replay", "mujoco", "odom", "slam", "apriltag", "fused"]
+    },
+    "pose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["frame", "x", "y", "z", "qx", "qy", "qz", "qw"],
+      "properties": {
+        "frame": {"const": "course"},
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "z": {"type": "number"},
+        "qx": {"type": "number"},
+        "qy": {"type": "number"},
+        "qz": {"type": "number"},
+        "qw": {"type": "number"}
+      }
+    },
+    "velocity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vx", "vy", "vz", "yawRate"],
+      "properties": {
+        "vx": {"type": "number"},
+        "vy": {"type": "number"},
+        "vz": {"type": "number"},
+        "yawRate": {"type": "number"}
+      }
+    },
+    "joints": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {"type": "number"}
+    },
+    "fsm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "mode", "taskId", "taskTime"],
+      "properties": {
+        "id": {"type": ["integer", "null"]},
+        "mode": {"type": ["integer", "null"]},
+        "taskId": {"type": ["integer", "null"]},
+        "taskTime": {"type": ["number", "null"]}
+      }
+    },
+    "localization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quality", "ageMs", "continuousSource", "absoluteSource"],
+      "properties": {
+        "quality": {
+          "type": "string",
+          "enum": ["GOOD", "ODOM_ONLY", "DEGRADED", "LOST"]
+        },
+        "ageMs": {"type": "number", "minimum": 0},
+        "continuousSource": {"type": "string", "enum": ["odom"]},
+        "absoluteSource": {
+          "type": ["string", "null"],
+          "enum": ["apriltag", "slam", null]
+        },
+        "lastAbsoluteFixAgeMs": {"type": ["number", "null"], "minimum": 0},
+        "positionStdM": {"type": ["number", "null"], "minimum": 0},
+        "yawStdRad": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "phase": {
+      "type": "string",
+      "enum": ["IDLE", "APPROACH", "ASCEND", "PLATFORM", "DESCEND", "EXIT", "DANCE", "DONE", "UNKNOWN"]
+    },
+    "batteryPercent": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+    "warnings": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}

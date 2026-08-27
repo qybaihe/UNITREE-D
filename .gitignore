@@ -7,8 +7,14 @@ local_unix.txt
 
 # Runtime/build outputs belong on the target machine, not in the handoff repo.
 logs/
+!plan/assets/logs/
+!plan/assets/logs/**
 workspace/
 build/
 **/build/
 .DS_Store
 
+
+# run/ 脚本创建的本地虚拟环境
+run/.venv/
+__pycache__/

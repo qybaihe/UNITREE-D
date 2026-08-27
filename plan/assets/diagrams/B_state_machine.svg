@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1108 500" width="1108" height="500" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,1 L9,5 L0,9" fill="none" stroke="#495057" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1108" height="500" fill="#ffffff"/>
+<text x="24" y="30" text-anchor="start" font-size="16" fill="#1e1e1e" font-weight="600">接待状态机：沙盘与真机使用完全相同的状态名，便于两边对照调试</text>
+<rect x="24" y="66" width="236" height="88" rx="10" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+<text x="142.0" y="89.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">IDLE　待机</text>
+<text x="142.0" y="111.5" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">门侧迎宾位</text>
+<text x="142.0" y="133.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">胸灯呼吸</text>
+<path d="M260,110.0 L294,110.0" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="300" y="66" width="236" height="88" rx="10" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>
+<text x="418.0" y="89.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">DETECT　视觉识别</text>
+<text x="418.0" y="111.5" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">门厅去重计数</text>
+<text x="418.0" y="133.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">输出人数</text>
+<path d="M536,110.0 L570,110.0" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="576" y="66" width="236" height="88" rx="10" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>
+<text x="694.0" y="89.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">GREET　语音播报</text>
+<text x="694.0" y="111.5" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">报人数 + 厅名</text>
+<text x="694.0" y="133.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">TTS 话术模板</text>
+<path d="M812,110.0 L846,110.0" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="852" y="66" width="236" height="88" rx="10" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>
+<text x="970.0" y="89.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">GESTURE　手势指引</text>
+<text x="970.0" y="111.5" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">右臂平举</text>
+<text x="970.0" y="133.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">掌心朝向目的地</text>
+<path d="M970.0,154 L970.0,246" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="852" y="252" width="236" height="88" rx="10" fill="#c5f6fa" stroke="#0c8599" stroke-width="2"/>
+<text x="970.0" y="275.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">LEAD　带路</text>
+<text x="970.0" y="297.4" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">航点导航</text>
+<text x="970.0" y="319.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">掉队检测 + 原地等待</text>
+<path d="M852,296.0 L818,296.0" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="576" y="252" width="236" height="88" rx="10" fill="#c5f6fa" stroke="#0c8599" stroke-width="2"/>
+<text x="694.0" y="275.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">SEAT　引导入座</text>
+<text x="694.0" y="297.4" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">侧身让位</text>
+<text x="694.0" y="319.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">确认全员落座</text>
+<path d="M576,296.0 L542,296.0" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ah)"/>
+<text x="559.0" y="240" text-anchor="middle" font-size="12" fill="#e8590c" font-weight="400">寿星标记</text>
+<rect x="300" y="252" width="236" height="88" rx="10" fill="#ffec99" stroke="#e8590c" stroke-width="2"/>
+<text x="418.0" y="275.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">BIRTHDAY　生日祝福</text>
+<text x="418.0" y="297.4" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">蛋糕上桌 · 祝福语</text>
+<text x="418.0" y="319.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">信息来自预订系统</text>
+<path d="M300,296.0 L266,296.0" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="24" y="252" width="236" height="88" rx="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+<text x="142.0" y="275.0" text-anchor="middle" font-size="14.5" fill="#1e1e1e" font-weight="600">RETURN　返回迎宾位</text>
+<text x="142.0" y="297.4" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">沿原路走回门口</text>
+<text x="142.0" y="319.9" text-anchor="middle" font-size="12.5" fill="#5b6672" font-weight="400">恢复待机姿态</text>
+<path d="M694.0,340 L694.0,386 L142.0,386 L142.0,348" fill="none" stroke="#495057" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+<rect x="366.0" y="375" width="104" height="19" rx="4" fill="#ffffff"/>
+<text x="418.0" y="390" text-anchor="middle" font-size="12" fill="#495057">无寿星时跳过</text>
+<text x="24" y="470" text-anchor="start" font-size="13.5" fill="#5b6672" font-weight="400">沙盘 sim.js 的状态名与 greeter_core 一比一对应。BIRTHDAY 是可选分支；RETURN 完成后回到 IDLE，构成闭环。</text>
+</svg>

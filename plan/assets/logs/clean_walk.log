@@ -1,0 +1,643 @@
+MuJoCo version 3.3.6
+Mujoco data is prepared
+1787833635.039322 [1] unitree_mu: selected interface "lo" is not multicast-capable: disabling multicast
+Using unitree_hg DDS IDL for robot g1
+<<------------- Link ------------->> 
+Link_index: 0, name: world
+Link_index: 1, name: pelvis
+Link_index: 2, name: left_hip_pitch_link
+Link_index: 3, name: left_hip_roll_link
+Link_index: 4, name: left_hip_yaw_link
+Link_index: 5, name: left_knee_link
+Link_index: 6, name: left_ankle_pitch_link
+Link_index: 7, name: left_ankle_roll_link
+Link_index: 8, name: right_hip_pitch_link
+Link_index: 9, name: right_hip_roll_link
+Link_index: 10, name: right_hip_yaw_link
+Link_index: 11, name: right_knee_link
+Link_index: 12, name: right_ankle_pitch_link
+Link_index: 13, name: right_ankle_roll_link
+Link_index: 14, name: waist_yaw_link
+Link_index: 15, name: waist_roll_link
+Link_index: 16, name: torso_link
+Link_index: 17, name: left_shoulder_pitch_link
+Link_index: 18, name: left_shoulder_roll_link
+Link_index: 19, name: left_shoulder_yaw_link
+Link_index: 20, name: left_elbow_link
+Link_index: 21, name: left_wrist_roll_link
+Link_index: 22, name: left_wrist_pitch_link
+Link_index: 23, name: left_wrist_yaw_link
+Link_index: 24, name: right_shoulder_pitch_link
+Link_index: 25, name: right_shoulder_roll_link
+Link_index: 26, name: right_shoulder_yaw_link
+Link_index: 27, name: right_elbow_link
+Link_index: 28, name: right_wrist_roll_link
+Link_index: 29, name: right_wrist_pitch_link
+Link_index: 30, name: right_wrist_yaw_link
+
+<<------------- Joint ------------->> 
+Joint_index: 0, name: floating_base_joint
+Joint_index: 1, name: left_hip_pitch_joint
+Joint_index: 2, name: left_hip_roll_joint
+Joint_index: 3, name: left_hip_yaw_joint
+Joint_index: 4, name: left_knee_joint
+Joint_index: 5, name: left_ankle_pitch_joint
+Joint_index: 6, name: left_ankle_roll_joint
+Joint_index: 7, name: right_hip_pitch_joint
+Joint_index: 8, name: right_hip_roll_joint
+Joint_index: 9, name: right_hip_yaw_joint
+Joint_index: 10, name: right_knee_joint
+Joint_index: 11, name: right_ankle_pitch_joint
+Joint_index: 12, name: right_ankle_roll_joint
+Joint_index: 13, name: waist_yaw_joint
+Joint_index: 14, name: waist_roll_joint
+Joint_index: 15, name: waist_pitch_joint
+Joint_index: 16, name: left_shoulder_pitch_joint
+Joint_index: 17, name: left_shoulder_roll_joint
+Joint_index: 18, name: left_shoulder_yaw_joint
+Joint_index: 19, name: left_elbow_joint
+Joint_index: 20, name: left_wrist_roll_joint
+Joint_index: 21, name: left_wrist_pitch_joint
+Joint_index: 22, name: left_wrist_yaw_joint
+Joint_index: 23, name: right_shoulder_pitch_joint
+Joint_index: 24, name: right_shoulder_roll_joint
+Joint_index: 25, name: right_shoulder_yaw_joint
+Joint_index: 26, name: right_elbow_joint
+Joint_index: 27, name: right_wrist_roll_joint
+Joint_index: 28, name: right_wrist_pitch_joint
+Joint_index: 29, name: right_wrist_yaw_joint
+
+<<------------- Actuator ------------->> 
+Actuator_index: 0, name: left_hip_pitch
+Actuator_index: 1, name: left_hip_roll
+Actuator_index: 2, name: left_hip_yaw
+Actuator_index: 3, name: left_knee
+Actuator_index: 4, name: left_ankle_pitch
+Actuator_index: 5, name: left_ankle_roll
+Actuator_index: 6, name: right_hip_pitch
+Actuator_index: 7, name: right_hip_roll
+Actuator_index: 8, name: right_hip_yaw
+Actuator_index: 9, name: right_knee
+Actuator_index: 10, name: right_ankle_pitch
+Actuator_index: 11, name: right_ankle_roll
+Actuator_index: 12, name: waist_yaw
+Actuator_index: 13, name: waist_roll
+Actuator_index: 14, name: waist_pitch
+Actuator_index: 15, name: left_shoulder_pitch
+Actuator_index: 16, name: left_shoulder_roll
+Actuator_index: 17, name: left_shoulder_yaw
+Actuator_index: 18, name: left_elbow
+Actuator_index: 19, name: left_wrist_roll
+Actuator_index: 20, name: left_wrist_pitch
+Actuator_index: 21, name: left_wrist_yaw
+Actuator_index: 22, name: right_shoulder_pitch
+Actuator_index: 23, name: right_shoulder_roll
+Actuator_index: 24, name: right_shoulder_yaw
+Actuator_index: 25, name: right_elbow
+Actuator_index: 26, name: right_wrist_roll
+Actuator_index: 27, name: right_wrist_pitch
+Actuator_index: 28, name: right_wrist_yaw
+
+<<------------- Sensor ------------->> 
+Sensor_index: 0, name: left_hip_pitch_pos, dim: 1
+Sensor_index: 1, name: left_hip_roll_pos, dim: 1
+Sensor_index: 2, name: left_hip_yaw_pos, dim: 1
+Sensor_index: 3, name: left_knee_pos, dim: 1
+Sensor_index: 4, name: left_ankle_pitch_pos, dim: 1
+Sensor_index: 5, name: left_ankle_roll_pos, dim: 1
+Sensor_index: 6, name: right_hip_pitch_pos, dim: 1
+Sensor_index: 7, name: right_hip_roll_pos, dim: 1
+Sensor_index: 8, name: right_hip_yaw_pos, dim: 1
+Sensor_index: 9, name: right_knee_pos, dim: 1
+Sensor_index: 10, name: right_ankle_pitch_pos, dim: 1
+Sensor_index: 11, name: right_ankle_roll_pos, dim: 1
+Sensor_index: 12, name: waist_yaw_pos, dim: 1
+Sensor_index: 13, name: waist_roll_pos, dim: 1
+Sensor_index: 14, name: waist_pitch_pos, dim: 1
+Sensor_index: 15, name: left_shoulder_pitch_pos, dim: 1
+Sensor_index: 16, name: left_shoulder_roll_pos, dim: 1
+Sensor_index: 17, name: left_shoulder_yaw_pos, dim: 1
+Sensor_index: 18, name: left_elbow_pos, dim: 1
+Sensor_index: 19, name: left_wrist_roll_pos, dim: 1
+Sensor_index: 20, name: left_wrist_pitch_pos, dim: 1
+Sensor_index: 21, name: left_wrist_yaw_pos, dim: 1
+Sensor_index: 22, name: right_shoulder_pitch_pos, dim: 1
+Sensor_index: 23, name: right_shoulder_roll_pos, dim: 1
+Sensor_index: 24, name: right_shoulder_yaw_pos, dim: 1
+Sensor_index: 25, name: right_elbow_pos, dim: 1
+Sensor_index: 26, name: right_wrist_roll_pos, dim: 1
+Sensor_index: 27, name: right_wrist_pitch_pos, dim: 1
+Sensor_index: 28, name: right_wrist_yaw_pos, dim: 1
+Sensor_index: 29, name: left_hip_pitch_vel, dim: 1
+Sensor_index: 30, name: left_hip_roll_vel, dim: 1
+Sensor_index: 31, name: left_hip_yaw_vel, dim: 1
+Sensor_index: 32, name: left_knee_vel, dim: 1
+Sensor_index: 33, name: left_ankle_pitch_vel, dim: 1
+Sensor_index: 34, name: left_ankle_roll_vel, dim: 1
+Sensor_index: 35, name: right_hip_pitch_vel, dim: 1
+Sensor_index: 36, name: right_hip_roll_vel, dim: 1
+Sensor_index: 37, name: right_hip_yaw_vel, dim: 1
+Sensor_index: 38, name: right_knee_vel, dim: 1
+Sensor_index: 39, name: right_ankle_pitch_vel, dim: 1
+Sensor_index: 40, name: right_ankle_roll_vel, dim: 1
+Sensor_index: 41, name: waist_yaw_vel, dim: 1
+Sensor_index: 42, name: waist_roll_vel, dim: 1
+Sensor_index: 43, name: waist_pitch_vel, dim: 1
+Sensor_index: 44, name: left_shoulder_pitch_vel, dim: 1
+Sensor_index: 45, name: left_shoulder_roll_vel, dim: 1
+Sensor_index: 46, name: left_shoulder_yaw_vel, dim: 1
+Sensor_index: 47, name: left_elbow_vel, dim: 1
+Sensor_index: 48, name: left_wrist_roll_vel, dim: 1
+Sensor_index: 49, name: left_wrist_pitch_vel, dim: 1
+Sensor_index: 50, name: left_wrist_yaw_vel, dim: 1
+Sensor_index: 51, name: right_shoulder_pitch_vel, dim: 1
+Sensor_index: 52, name: right_shoulder_roll_vel, dim: 1
+Sensor_index: 53, name: right_shoulder_yaw_vel, dim: 1
+Sensor_index: 54, name: right_elbow_vel, dim: 1
+Sensor_index: 55, name: right_wrist_roll_vel, dim: 1
+Sensor_index: 56, name: right_wrist_pitch_vel, dim: 1
+Sensor_index: 57, name: right_wrist_yaw_vel, dim: 1
+Sensor_index: 58, name: left_hip_pitch_torque, dim: 1
+Sensor_index: 59, name: left_hip_roll_torque, dim: 1
+Sensor_index: 60, name: left_hip_yaw_torque, dim: 1
+Sensor_index: 61, name: left_knee_torque, dim: 1
+Sensor_index: 62, name: left_ankle_pitch_torque, dim: 1
+Sensor_index: 63, name: left_ankle_roll_torque, dim: 1
+Sensor_index: 64, name: right_hip_pitch_torque, dim: 1
+Sensor_index: 65, name: right_hip_roll_torque, dim: 1
+Sensor_index: 66, name: right_hip_yaw_torque, dim: 1
+Sensor_index: 67, name: right_knee_torque, dim: 1
+Sensor_index: 68, name: right_ankle_pitch_torque, dim: 1
+Sensor_index: 69, name: right_ankle_roll_torque, dim: 1
+Sensor_index: 70, name: waist_yaw_torque, dim: 1
+Sensor_index: 71, name: waist_roll_torque, dim: 1
+Sensor_index: 72, name: waist_pitch_torque, dim: 1
+Sensor_index: 73, name: left_shoulder_pitch_torque, dim: 1
+Sensor_index: 74, name: left_shoulder_roll_torque, dim: 1
+Sensor_index: 75, name: left_shoulder_yaw_torque, dim: 1
+Sensor_index: 76, name: left_elbow_torque, dim: 1
+Sensor_index: 77, name: left_wrist_roll_torque, dim: 1
+Sensor_index: 78, name: left_wrist_pitch_torque, dim: 1
+Sensor_index: 79, name: left_wrist_yaw_torque, dim: 1
+Sensor_index: 80, name: right_shoulder_pitch_torque, dim: 1
+Sensor_index: 81, name: right_shoulder_roll_torque, dim: 1
+Sensor_index: 82, name: right_shoulder_yaw_torque, dim: 1
+Sensor_index: 83, name: right_elbow_torque, dim: 1
+Sensor_index: 84, name: right_wrist_roll_torque, dim: 1
+Sensor_index: 85, name: right_wrist_pitch_torque, dim: 1
+Sensor_index: 86, name: right_wrist_yaw_torque, dim: 1
+Sensor_index: 87, name: imu_quat, dim: 4
+Sensor_index: 91, name: imu_gyro, dim: 3
+Sensor_index: 94, name: imu_acc, dim: 3
+Sensor_index: 97, name: frame_pos, dim: 3
+Sensor_index: 100, name: frame_vel, dim: 3
+Sensor_index: 103, name: secondary_imu_quat, dim: 4
+Sensor_index: 107, name: secondary_imu_gyro, dim: 3
+Sensor_index: 110, name: secondary_imu_acc, dim: 3
+
+[telemetry] t=0.0020 x=-0.0000 y=-0.0000 z=0.7930 qw=1.0000 qx=0.0000 qy=0.0000 qz=0.0000 vx=-0.0000 vy=-0.0000 vz=-0.0196 left_contact=0 right_contact=0
+[telemetry] t=0.1020 x=0.0025 y=-0.0000 z=0.7929 qw=1.0000 qx=0.0000 qy=0.0052 qz=-0.0000 vx=0.0468 vy=-0.0001 vz=0.0146 left_contact=0 right_contact=0
+[telemetry] t=0.2020 x=0.0090 y=-0.0000 z=0.7947 qw=0.9999 qx=0.0001 qy=0.0172 qz=0.0001 vx=0.0838 vy=-0.0002 vz=0.0134 left_contact=0 right_contact=0
+[telemetry] t=0.3020 x=0.0168 y=0.0001 z=0.7933 qw=0.9992 qx=-0.0001 qy=0.0388 qz=-0.0006 vx=0.0430 vy=0.0053 vz=-0.0421 left_contact=0 right_contact=0
+[telemetry] t=0.4020 x=0.0189 y=0.0002 z=0.7897 qw=0.9989 qx=-0.0004 qy=0.0467 qz=0.0001 vx=0.0033 vy=-0.0005 vz=-0.0287 left_contact=0 right_contact=1
+[telemetry] t=0.5020 x=0.0181 y=0.0001 z=0.7897 qw=0.9991 qx=0.0000 qy=0.0414 qz=0.0005 vx=-0.0105 vy=-0.0013 vz=0.0070 left_contact=1 right_contact=1
+[telemetry] t=0.6020 x=0.0168 y=0.0000 z=0.7907 qw=0.9993 qx=0.0001 qy=0.0365 qz=0.0009 vx=-0.0200 vy=-0.0009 vz=0.0126 left_contact=1 right_contact=1
+[telemetry] t=0.7020 x=0.0140 y=-0.0001 z=0.7919 qw=0.9996 qx=0.0001 qy=0.0298 qz=0.0011 vx=-0.0363 vy=-0.0008 vz=0.0080 left_contact=0 right_contact=0
+[telemetry] t=0.8020 x=0.0098 y=-0.0001 z=0.7922 qw=0.9997 qx=0.0000 qy=0.0231 qz=0.0012 vx=-0.0459 vy=-0.0006 vz=-0.0012 left_contact=0 right_contact=0
+[telemetry] t=0.9020 x=0.0050 y=-0.0002 z=0.7917 qw=0.9998 qx=-0.0001 qy=0.0177 qz=0.0012 vx=-0.0490 vy=-0.0005 vz=-0.0081 left_contact=0 right_contact=0
+[telemetry] t=1.0020 x=0.0005 y=-0.0003 z=0.7919 qw=0.9999 qx=-0.0001 qy=0.0148 qz=0.0012 vx=-0.0416 vy=-0.0004 vz=0.0067 left_contact=1 right_contact=1
+[telemetry] t=1.1020 x=-0.0030 y=-0.0003 z=0.7924 qw=0.9999 qx=-0.0001 qy=0.0141 qz=0.0012 vx=-0.0259 vy=-0.0003 vz=0.0015 left_contact=0 right_contact=0
+[telemetry] t=1.2020 x=-0.0051 y=-0.0003 z=0.7922 qw=0.9999 qx=-0.0001 qy=0.0164 qz=0.0011 vx=-0.0179 vy=0.0000 vz=-0.0057 left_contact=0 right_contact=0
+[telemetry] t=1.3020 x=-0.0068 y=-0.0003 z=0.7914 qw=0.9997 qx=-0.0001 qy=0.0231 qz=0.0007 vx=-0.0176 vy=0.0000 vz=-0.0068 left_contact=0 right_contact=0
+[telemetry] t=1.4020 x=-0.0079 y=-0.0003 z=0.7910 qw=0.9996 qx=-0.0001 qy=0.0282 qz=-0.0000 vx=-0.0025 vy=0.0002 vz=-0.0013 left_contact=1 right_contact=1
+[telemetry] t=1.5020 x=-0.0074 y=-0.0003 z=0.7913 qw=0.9996 qx=0.0000 qy=0.0272 qz=-0.0010 vx=0.0100 vy=0.0003 vz=0.0080 left_contact=1 right_contact=1
+[telemetry] t=1.6020 x=-0.0063 y=-0.0002 z=0.7922 qw=0.9997 qx=0.0000 qy=0.0246 qz=-0.0014 vx=0.0116 vy=0.0002 vz=0.0076 left_contact=1 right_contact=1
+[telemetry] t=1.7020 x=-0.0052 y=-0.0002 z=0.7927 qw=0.9997 qx=0.0000 qy=0.0242 qz=-0.0015 vx=0.0098 vy=0.0003 vz=0.0028 left_contact=1 right_contact=1
+[telemetry] t=1.8020 x=-0.0041 y=-0.0002 z=0.7927 qw=0.9997 qx=0.0000 qy=0.0251 qz=-0.0016 vx=0.0140 vy=0.0004 vz=-0.0019 left_contact=1 right_contact=1
+[telemetry] t=1.9020 x=-0.0024 y=-0.0001 z=0.7925 qw=0.9997 qx=0.0000 qy=0.0256 qz=-0.0017 vx=0.0189 vy=0.0003 vz=-0.0016 left_contact=1 right_contact=1
+[telemetry] t=2.0040 x=-0.0004 y=-0.0001 z=0.7925 qw=0.9997 qx=-0.0000 qy=0.0258 qz=-0.0017 vx=0.0201 vy=0.0002 vz=0.0012 left_contact=1 right_contact=1
+[telemetry] t=2.1060 x=0.0016 y=-0.0001 z=0.7927 qw=0.9997 qx=-0.0000 qy=0.0261 qz=-0.0017 vx=0.0191 vy=0.0001 vz=0.0017 left_contact=1 right_contact=1
+[telemetry] t=2.2080 x=0.0035 y=-0.0001 z=0.7928 qw=0.9996 qx=-0.0000 qy=0.0264 qz=-0.0016 vx=0.0174 vy=-0.0000 vz=0.0003 left_contact=1 right_contact=1
+[telemetry] t=2.3100 x=0.0051 y=-0.0001 z=0.7927 qw=0.9996 qx=-0.0000 qy=0.0267 qz=-0.0016 vx=0.0147 vy=-0.0002 vz=-0.0008 left_contact=1 right_contact=1
+[telemetry] t=2.4120 x=0.0065 y=-0.0001 z=0.7926 qw=0.9996 qx=-0.0000 qy=0.0267 qz=-0.0016 vx=0.0109 vy=-0.0003 vz=-0.0013 left_contact=1 right_contact=1
+[telemetry] t=2.5140 x=0.0074 y=-0.0002 z=0.7925 qw=0.9996 qx=0.0000 qy=0.0266 qz=-0.0015 vx=0.0083 vy=-0.0004 vz=-0.0013 left_contact=1 right_contact=1
+[telemetry] t=2.6160 x=0.0078 y=-0.0002 z=0.7923 qw=0.9997 qx=0.0000 qy=0.0263 qz=-0.0016 vx=-0.0147 vy=0.0002 vz=0.0037 left_contact=0 right_contact=0
+[telemetry] t=2.7180 x=0.0078 y=-0.0002 z=0.7919 qw=0.9997 qx=0.0001 qy=0.0261 qz=-0.0016 vx=-0.0228 vy=-0.0003 vz=0.0010 left_contact=0 right_contact=1
+[telemetry] t=2.8200 x=0.0073 y=-0.0002 z=0.7914 qw=0.9997 qx=0.0001 qy=0.0259 qz=-0.0015 vx=-0.0231 vy=0.0008 vz=0.0018 left_contact=1 right_contact=1
+[telemetry] t=2.9220 x=0.0067 y=-0.0003 z=0.7909 qw=0.9997 qx=0.0001 qy=0.0249 qz=-0.0016 vx=0.0101 vy=-0.0004 vz=-0.0101 left_contact=1 right_contact=0
+[telemetry] t=3.0240 x=0.0055 y=-0.0003 z=0.7906 qw=0.9997 qx=0.0001 qy=0.0242 qz=-0.0018 vx=0.0051 vy=0.0006 vz=-0.0106 left_contact=1 right_contact=0
+[telemetry] t=3.1260 x=0.0043 y=-0.0003 z=0.7902 qw=0.9997 qx=0.0001 qy=0.0233 qz=-0.0018 vx=-0.0286 vy=-0.0001 vz=0.0026 left_contact=0 right_contact=1
+[telemetry] t=3.2280 x=0.0037 y=-0.0002 z=0.7897 qw=0.9997 qx=0.0001 qy=0.0232 qz=-0.0019 vx=0.0128 vy=-0.0002 vz=-0.0130 left_contact=1 right_contact=1
+[telemetry] t=3.3300 x=0.0027 y=-0.0002 z=0.7895 qw=0.9997 qx=0.0001 qy=0.0225 qz=-0.0020 vx=-0.0092 vy=0.0001 vz=-0.0064 left_contact=1 right_contact=0
+[telemetry] t=3.4320 x=0.0014 y=-0.0002 z=0.7890 qw=0.9998 qx=0.0001 qy=0.0222 qz=-0.0019 vx=-0.0340 vy=0.0004 vz=-0.0004 left_contact=0 right_contact=0
+[telemetry] t=3.5340 x=0.0008 y=-0.0002 z=0.7886 qw=0.9997 qx=0.0001 qy=0.0229 qz=-0.0019 vx=0.0077 vy=0.0001 vz=-0.0078 left_contact=1 right_contact=1
+[telemetry] t=3.6360 x=0.0004 y=-0.0002 z=0.7882 qw=0.9997 qx=0.0001 qy=0.0225 qz=-0.0018 vx=0.0025 vy=0.0002 vz=-0.0053 left_contact=0 right_contact=0
+[telemetry] t=3.7380 x=0.0008 y=-0.0002 z=0.7879 qw=0.9997 qx=0.0001 qy=0.0227 qz=-0.0016 vx=0.0027 vy=0.0003 vz=0.0050 left_contact=1 right_contact=0
+[telemetry] t=3.8400 x=0.0017 y=-0.0002 z=0.7879 qw=0.9997 qx=0.0001 qy=0.0228 qz=-0.0013 vx=0.0071 vy=0.0001 vz=-0.0006 left_contact=1 right_contact=1
+[telemetry] t=3.9420 x=0.0024 y=-0.0001 z=0.7878 qw=0.9997 qx=0.0001 qy=0.0249 qz=-0.0012 vx=0.0177 vy=0.0001 vz=-0.0055 left_contact=0 right_contact=0
+[telemetry] t=4.0440 x=0.0036 y=-0.0001 z=0.7878 qw=0.9997 qx=0.0001 qy=0.0261 qz=-0.0011 vx=0.0211 vy=0.0001 vz=-0.0039 left_contact=1 right_contact=1
+[telemetry] t=4.1460 x=0.0047 y=-0.0001 z=0.7879 qw=0.9996 qx=0.0001 qy=0.0268 qz=-0.0011 vx=0.0199 vy=0.0002 vz=-0.0020 left_contact=1 right_contact=1
+[telemetry] t=4.2480 x=0.0058 y=-0.0001 z=0.7881 qw=0.9996 qx=0.0001 qy=0.0267 qz=-0.0011 vx=0.0151 vy=0.0001 vz=-0.0033 left_contact=0 right_contact=0
+[telemetry] t=4.3500 x=0.0064 y=-0.0001 z=0.7881 qw=0.9996 qx=0.0001 qy=0.0275 qz=-0.0012 vx=0.0021 vy=0.0002 vz=-0.0086 left_contact=1 right_contact=1
+[telemetry] t=4.4520 x=0.0061 y=-0.0001 z=0.7880 qw=0.9996 qx=0.0001 qy=0.0268 qz=-0.0013 vx=-0.0306 vy=0.0002 vz=0.0054 left_contact=1 right_contact=1
+[telemetry] t=4.5540 x=0.0068 y=-0.0001 z=0.7883 qw=0.9996 qx=0.0001 qy=0.0266 qz=-0.0013 vx=0.0157 vy=0.0001 vz=-0.0131 left_contact=1 right_contact=1
+[telemetry] t=4.6560 x=0.0055 y=-0.0001 z=0.7882 qw=0.9996 qx=0.0002 qy=0.0280 qz=-0.0014 vx=0.0034 vy=0.0000 vz=-0.0064 left_contact=0 right_contact=0
+[telemetry] t=4.7580 x=0.0107 y=0.0003 z=0.7896 qw=0.9997 qx=0.0011 qy=0.0261 qz=-0.0035 vx=0.0609 vy=-0.0021 vz=0.0322 left_contact=1 right_contact=1
+[telemetry] t=4.8600 x=0.0128 y=0.0006 z=0.7938 qw=0.9996 qx=0.0096 qy=0.0231 qz=-0.0086 vx=0.0257 vy=0.0089 vz=0.0194 left_contact=0 right_contact=0
+[telemetry] t=4.9620 x=0.0113 y=0.0005 z=0.7959 qw=0.9997 qx=0.0102 qy=0.0183 qz=-0.0105 vx=-0.0115 vy=-0.0112 vz=0.0155 left_contact=0 right_contact=0
+[telemetry] t=5.0640 x=0.0077 y=0.0001 z=0.7967 qw=0.9999 qx=0.0083 qy=0.0099 qz=-0.0110 vx=-0.0611 vy=-0.0009 vz=0.0034 left_contact=0 right_contact=0
+[telemetry] t=5.1660 x=0.0022 y=0.0010 z=0.7968 qw=0.9999 qx=0.0067 qy=0.0030 qz=-0.0116 vx=-0.0542 vy=0.0140 vz=0.0172 left_contact=0 right_contact=1
+[telemetry] t=5.2680 x=-0.0047 y=0.0023 z=0.7988 qw=1.0000 qx=-0.0018 qy=-0.0009 qz=-0.0080 vx=-0.1078 vy=-0.0011 vz=0.0229 left_contact=0 right_contact=0
+[telemetry] t=5.3700 x=-0.0071 y=0.0022 z=0.7996 qw=1.0000 qx=-0.0070 qy=-0.0025 qz=-0.0002 vx=-0.0074 vy=0.0248 vz=-0.0049 left_contact=0 right_contact=0
+[telemetry] t=5.4720 x=-0.0109 y=0.0031 z=0.7992 qw=0.9999 qx=-0.0155 qy=-0.0024 qz=0.0001 vx=0.0037 vy=-0.0042 vz=-0.0187 left_contact=0 right_contact=0
+[telemetry] t=5.5740 x=-0.0123 y=0.0027 z=0.7981 qw=0.9998 qx=-0.0178 qy=0.0042 qz=-0.0051 vx=-0.0390 vy=0.0118 vz=-0.0141 left_contact=0 right_contact=0
+[telemetry] t=5.6760 x=-0.0136 y=0.0019 z=0.7965 qw=0.9999 qx=-0.0095 qy=0.0132 qz=0.0002 vx=-0.0134 vy=-0.0094 vz=-0.0168 left_contact=0 right_contact=0
+[telemetry] t=5.7780 x=-0.0148 y=0.0013 z=0.7955 qw=0.9999 qx=0.0043 qy=0.0157 qz=0.0005 vx=-0.0028 vy=-0.0020 vz=-0.0018 left_contact=0 right_contact=0
+[telemetry] t=5.8800 x=-0.0150 y=-0.0013 z=0.7949 qw=0.9999 qx=0.0076 qy=0.0145 qz=-0.0002 vx=0.0000 vy=-0.0414 vz=-0.0104 left_contact=0 right_contact=0
+[telemetry] t=5.9820 x=-0.0144 y=-0.0042 z=0.7937 qw=0.9998 qx=0.0101 qy=0.0142 qz=-0.0067 vx=0.0106 vy=-0.0304 vz=-0.0133 left_contact=0 right_contact=0
+[band] ramp started at sim t=6.0020 from length=0.5000 to length=2.1000
+[telemetry] t=6.0840 x=-0.0134 y=-0.0051 z=0.7926 qw=0.9998 qx=0.0098 qy=0.0137 qz=-0.0127 vx=0.0125 vy=-0.0146 vz=-0.0042 left_contact=0 right_contact=1
+[telemetry] t=6.1860 x=-0.0121 y=-0.0085 z=0.7906 qw=0.9996 qx=-0.0019 qy=0.0105 qz=-0.0245 vx=0.0197 vy=-0.0366 vz=-0.0369 left_contact=0 right_contact=1
+[telemetry] t=6.2880 x=-0.0106 y=-0.0088 z=0.7876 qw=0.9995 qx=-0.0019 qy=0.0110 qz=-0.0295 vx=0.0074 vy=0.0067 vz=-0.0253 left_contact=1 right_contact=0
+[telemetry] t=6.3900 x=-0.0087 y=-0.0067 z=0.7878 qw=0.9994 qx=0.0039 qy=0.0117 qz=-0.0320 vx=0.0245 vy=0.0269 vz=0.0263 left_contact=1 right_contact=1
+[telemetry] t=6.4920 x=-0.0058 y=-0.0029 z=0.7886 qw=0.9994 qx=0.0032 qy=0.0124 qz=-0.0310 vx=0.0280 vy=0.0130 vz=-0.0077 left_contact=0 right_contact=1
+[telemetry] t=6.5940 x=-0.0021 y=-0.0008 z=0.7859 qw=0.9993 qx=-0.0039 qy=0.0125 qz=-0.0353 vx=0.0399 vy=0.0267 vz=0.0073 left_contact=1 right_contact=1
+[telemetry] t=6.6960 x=0.0017 y=0.0017 z=0.7872 qw=0.9992 qx=-0.0062 qy=0.0127 qz=-0.0386 vx=0.0230 vy=0.0283 vz=-0.0147 left_contact=1 right_contact=1
+[telemetry] t=6.7980 x=0.0035 y=0.0031 z=0.7857 qw=0.9991 qx=-0.0017 qy=0.0129 qz=-0.0407 vx=0.0193 vy=-0.0104 vz=0.0002 left_contact=1 right_contact=1
+[telemetry] t=6.9000 x=0.0046 y=0.0024 z=0.7856 qw=0.9990 qx=0.0002 qy=0.0126 qz=-0.0426 vx=0.0016 vy=-0.0131 vz=-0.0043 left_contact=1 right_contact=1
+[telemetry] t=7.0020 x=0.0050 y=0.0005 z=0.7853 qw=0.9990 qx=-0.0007 qy=0.0128 qz=-0.0418 vx=0.0039 vy=-0.0173 vz=-0.0018 left_contact=1 right_contact=1
+[telemetry] t=7.1040 x=0.0057 y=-0.0017 z=0.7853 qw=0.9990 qx=-0.0009 qy=0.0134 qz=-0.0421 vx=0.0005 vy=-0.0200 vz=0.0016 left_contact=1 right_contact=1
+[telemetry] t=7.2060 x=0.0057 y=-0.0030 z=0.7854 qw=0.9989 qx=0.0007 qy=0.0137 qz=-0.0446 vx=-0.0089 vy=-0.0085 vz=0.0012 left_contact=1 right_contact=1
+[telemetry] t=7.3080 x=0.0051 y=-0.0029 z=0.7854 qw=0.9990 qx=0.0027 qy=0.0127 qz=-0.0421 vx=0.0067 vy=0.0246 vz=-0.0057 left_contact=1 right_contact=1
+[telemetry] t=7.4100 x=0.0065 y=-0.0011 z=0.7846 qw=0.9992 qx=0.0009 qy=0.0126 qz=-0.0390 vx=0.0242 vy=0.0263 vz=-0.0095 left_contact=1 right_contact=1
+[telemetry] t=7.5120 x=0.0103 y=0.0006 z=0.7847 qw=0.9991 qx=-0.0033 qy=0.0113 qz=-0.0396 vx=0.0392 vy=-0.0116 vz=0.0083 left_contact=1 right_contact=0
+[telemetry] t=7.6140 x=0.0143 y=-0.0015 z=0.7863 qw=0.9990 qx=-0.0061 qy=0.0118 qz=-0.0425 vx=0.0344 vy=-0.0246 vz=-0.0022 left_contact=1 right_contact=1
+[telemetry] t=7.7160 x=0.0149 y=-0.0052 z=0.7852 qw=0.9988 qx=0.0078 qy=0.0160 qz=-0.0450 vx=-0.0226 vy=-0.0246 vz=0.0176 left_contact=1 right_contact=1
+[telemetry] t=7.8180 x=0.0160 y=-0.0054 z=0.7900 qw=0.9985 qx=0.0211 qy=0.0104 qz=-0.0497 vx=0.0105 vy=0.0366 vz=0.0473 left_contact=0 right_contact=1
+[telemetry] t=7.9200 x=0.0191 y=-0.0010 z=0.7909 qw=0.9982 qx=0.0242 qy=0.0089 qz=-0.0542 vx=0.0539 vy=0.0321 vz=-0.0440 left_contact=0 right_contact=1
+[telemetry] t=8.0220 x=0.0249 y=0.0029 z=0.7844 qw=0.9986 qx=0.0010 qy=0.0060 qz=-0.0535 vx=0.0656 vy=0.0557 vz=-0.0080 left_contact=1 right_contact=1
+[telemetry] t=8.1220 x=0.0336 y=0.0088 z=0.7889 qw=0.9979 qx=-0.0062 qy=-0.0046 qz=-0.0649 vx=0.0854 vy=0.0504 vz=0.0471 left_contact=1 right_contact=1
+[telemetry] t=8.2220 x=0.0387 y=0.0146 z=0.7864 qw=0.9970 qx=0.0053 qy=-0.0038 qz=-0.0777 vx=0.0364 vy=0.0336 vz=-0.1041 left_contact=1 right_contact=0
+[telemetry] t=8.3220 x=0.0492 y=0.0204 z=0.7869 qw=0.9965 qx=0.0068 qy=-0.0000 qz=-0.0833 vx=0.1223 vy=0.0802 vz=0.0197 left_contact=1 right_contact=1
+[telemetry] t=8.4220 x=0.0621 y=0.0227 z=0.7851 qw=0.9958 qx=-0.0042 qy=0.0028 qz=-0.0910 vx=0.1640 vy=-0.0194 vz=0.0413 left_contact=1 right_contact=1
+[telemetry] t=8.5220 x=0.0756 y=0.0176 z=0.7905 qw=0.9958 qx=-0.0117 qy=0.0034 qz=-0.0902 vx=0.1153 vy=-0.0675 vz=0.0371 left_contact=1 right_contact=0
+[telemetry] t=8.6220 x=0.0880 y=0.0060 z=0.7905 qw=0.9962 qx=-0.0067 qy=-0.0010 qz=-0.0867 vx=0.1336 vy=-0.1295 vz=-0.0656 left_contact=1 right_contact=0
+[telemetry] t=8.7220 x=0.1013 y=-0.0059 z=0.7848 qw=0.9965 qx=0.0077 qy=-0.0106 qz=-0.0820 vx=0.1291 vy=-0.0825 vz=0.0166 left_contact=1 right_contact=1
+[telemetry] t=8.8220 x=0.1152 y=-0.0101 z=0.7894 qw=0.9971 qx=0.0114 qy=-0.0152 qz=-0.0738 vx=0.1439 vy=-0.0229 vz=0.0367 left_contact=0 right_contact=1
+[telemetry] t=8.9220 x=0.1328 y=-0.0108 z=0.7876 qw=0.9978 qx=0.0007 qy=-0.0159 qz=-0.0645 vx=0.1986 vy=-0.0223 vz=-0.0492 left_contact=1 right_contact=1
+[telemetry] t=9.0220 x=0.1554 y=-0.0117 z=0.7862 qw=0.9973 qx=-0.0060 qy=-0.0177 qz=-0.0708 vx=0.2060 vy=-0.0208 vz=-0.0068 left_contact=1 right_contact=1
+[telemetry] t=9.1220 x=0.1760 y=-0.0196 z=0.7872 qw=0.9965 qx=-0.0048 qy=-0.0138 qz=-0.0820 vx=0.2119 vy=-0.1216 vz=0.0209 left_contact=1 right_contact=0
+[telemetry] t=9.2220 x=0.1949 y=-0.0350 z=0.7855 qw=0.9966 qx=0.0042 qy=-0.0069 qz=-0.0819 vx=0.1683 vy=-0.1874 vz=-0.0753 left_contact=1 right_contact=1
+[telemetry] t=9.3220 x=0.2125 y=-0.0503 z=0.7875 qw=0.9965 qx=0.0157 qy=-0.0090 qz=-0.0821 vx=0.1738 vy=-0.1201 vz=0.0808 left_contact=0 right_contact=1
+[telemetry] t=9.4220 x=0.2322 y=-0.0555 z=0.7922 qw=0.9962 qx=0.0202 qy=-0.0163 qz=-0.0826 vx=0.2265 vy=-0.0292 vz=0.0070 left_contact=0 right_contact=1
+[telemetry] t=9.5220 x=0.2550 y=-0.0560 z=0.7882 qw=0.9964 qx=0.0059 qy=-0.0129 qz=-0.0832 vx=0.2275 vy=-0.0067 vz=-0.0986 left_contact=0 right_contact=1
+[telemetry] t=9.6220 x=0.2782 y=-0.0541 z=0.7830 qw=0.9962 qx=-0.0088 qy=-0.0111 qz=-0.0860 vx=0.2292 vy=0.0056 vz=-0.0003 left_contact=1 right_contact=1
+[telemetry] t=9.7220 x=0.2993 y=-0.0536 z=0.7864 qw=0.9955 qx=-0.0092 qy=-0.0160 qz=-0.0930 vx=0.1843 vy=-0.0147 vz=0.0296 left_contact=1 right_contact=0
+[telemetry] t=9.8220 x=0.3155 y=-0.0618 z=0.7886 qw=0.9950 qx=-0.0056 qy=-0.0187 qz=-0.0975 vx=0.1457 vy=-0.1477 vz=-0.0026 left_contact=1 right_contact=0
+[telemetry] t=9.9220 x=0.3314 y=-0.0744 z=0.7850 qw=0.9949 qx=0.0076 qy=-0.0189 qz=-0.0988 vx=0.1770 vy=-0.1199 vz=0.0210 left_contact=1 right_contact=1
+[band] ramp completed at sim t=10.0000 length=2.1000
+[telemetry] t=10.0220 x=0.3498 y=-0.0833 z=0.7889 qw=0.9952 qx=0.0092 qy=-0.0221 qz=-0.0953 vx=0.2036 vy=-0.0352 vz=0.0106 left_contact=0 right_contact=1
+[telemetry] t=10.1220 x=0.3736 y=-0.0840 z=0.7862 qw=0.9956 qx=-0.0020 qy=-0.0221 qz=-0.0913 vx=0.2768 vy=-0.0043 vz=-0.0401 left_contact=1 right_contact=1
+[band] released at sim t=10.2000
+[telemetry] t=10.2220 x=0.4015 y=-0.0848 z=0.7839 qw=0.9947 qx=-0.0033 qy=-0.0217 qz=-0.1001 vx=0.2614 vy=-0.0553 vz=0.0208 left_contact=1 right_contact=0
+[telemetry] t=10.3220 x=0.4318 y=-0.0964 z=0.7865 qw=0.9944 qx=-0.0038 qy=-0.0163 qz=-0.1043 vx=0.2949 vy=-0.1265 vz=0.0186 left_contact=1 right_contact=0
+[telemetry] t=10.4220 x=0.4611 y=-0.1172 z=0.7796 qw=0.9939 qx=0.0120 qy=-0.0063 qz=-0.1090 vx=0.3279 vy=-0.1918 vz=-0.0578 left_contact=1 right_contact=1
+[telemetry] t=10.5220 x=0.4914 y=-0.1352 z=0.7858 qw=0.9941 qx=0.0192 qy=-0.0058 qz=-0.1070 vx=0.2912 vy=-0.1270 vz=0.0835 left_contact=0 right_contact=1
+[telemetry] t=10.6220 x=0.5229 y=-0.1436 z=0.7887 qw=0.9937 qx=0.0169 qy=-0.0084 qz=-0.1108 vx=0.3263 vy=-0.0412 vz=-0.0020 left_contact=0 right_contact=1
+[telemetry] t=10.7220 x=0.5574 y=-0.1469 z=0.7841 qw=0.9940 qx=-0.0009 qy=-0.0037 qz=-0.1092 vx=0.3448 vy=-0.0224 vz=-0.0738 left_contact=1 right_contact=1
+[telemetry] t=10.8220 x=0.5908 y=-0.1480 z=0.7840 qw=0.9934 qx=-0.0086 qy=-0.0041 qz=-0.1139 vx=0.3306 vy=-0.0220 vz=0.0625 left_contact=1 right_contact=1
+[telemetry] t=10.9220 x=0.6222 y=-0.1523 z=0.7882 qw=0.9934 qx=-0.0105 qy=-0.0117 qz=-0.1139 vx=0.2853 vy=-0.1051 vz=0.0093 left_contact=1 right_contact=0
+[telemetry] t=11.0220 x=0.6504 y=-0.1646 z=0.7839 qw=0.9935 qx=0.0032 qy=-0.0109 qz=-0.1131 vx=0.2893 vy=-0.1081 vz=-0.0565 left_contact=1 right_contact=1
+[telemetry] t=11.1220 x=0.6765 y=-0.1765 z=0.7864 qw=0.9940 qx=0.0058 qy=-0.0125 qz=-0.1090 vx=0.2679 vy=-0.0721 vz=0.0436 left_contact=1 right_contact=1
+[telemetry] t=11.2220 x=0.7061 y=-0.1809 z=0.7884 qw=0.9938 qx=0.0048 qy=-0.0158 qz=-0.1097 vx=0.3136 vy=-0.0066 vz=-0.0140 left_contact=0 right_contact=1
+[telemetry] t=11.3220 x=0.7387 y=-0.1810 z=0.7837 qw=0.9944 qx=-0.0087 qy=-0.0079 qz=-0.1047 vx=0.3125 vy=-0.0237 vz=-0.0221 left_contact=1 right_contact=1
+[telemetry] t=11.4220 x=0.7707 y=-0.1823 z=0.7871 qw=0.9941 qx=-0.0139 qy=-0.0056 qz=-0.1073 vx=0.3131 vy=-0.0619 vz=0.0465 left_contact=1 right_contact=0
+[telemetry] t=11.5220 x=0.8015 y=-0.1913 z=0.7890 qw=0.9941 qx=-0.0114 qy=-0.0039 qz=-0.1075 vx=0.2973 vy=-0.1244 vz=-0.0146 left_contact=1 right_contact=0
+[telemetry] t=11.6220 x=0.8316 y=-0.2049 z=0.7820 qw=0.9942 qx=0.0047 qy=0.0009 qz=-0.1074 vx=0.2940 vy=-0.1573 vz=0.0148 left_contact=1 right_contact=1
+[telemetry] t=11.7220 x=0.8618 y=-0.2185 z=0.7882 qw=0.9943 qx=0.0107 qy=-0.0006 qz=-0.1059 vx=0.3271 vy=-0.0952 vz=0.0528 left_contact=0 right_contact=1
+[telemetry] t=11.8220 x=0.8952 y=-0.2243 z=0.7882 qw=0.9942 qx=0.0083 qy=-0.0039 qz=-0.1069 vx=0.3804 vy=0.0018 vz=-0.0521 left_contact=0 right_contact=1
+[telemetry] t=11.9220 x=0.9297 y=-0.2272 z=0.7827 qw=0.9946 qx=-0.0035 qy=0.0033 qz=-0.1038 vx=0.3027 vy=0.0180 vz=-0.0004 left_contact=1 right_contact=1
+[telemetry] t=12.0220 x=0.9625 y=-0.2285 z=0.7875 qw=0.9942 qx=-0.0119 qy=-0.0000 qz=-0.1068 vx=0.3443 vy=-0.0654 vz=0.0527 left_contact=1 right_contact=0
+[telemetry] t=12.1220 x=0.9934 y=-0.2369 z=0.7872 qw=0.9945 qx=-0.0060 qy=0.0010 qz=-0.1041 vx=0.2990 vy=-0.1210 vz=-0.0725 left_contact=1 right_contact=0
+[telemetry] t=12.2220 x=1.0246 y=-0.2475 z=0.7837 qw=0.9947 qx=0.0039 qy=0.0018 qz=-0.1024 vx=0.2668 vy=-0.1234 vz=0.0416 left_contact=1 right_contact=1
+[telemetry] t=12.3220 x=1.0550 y=-0.2546 z=0.7877 qw=0.9947 qx=0.0053 qy=-0.0015 qz=-0.1023 vx=0.3235 vy=-0.0149 vz=0.0204 left_contact=0 right_contact=1
+[telemetry] t=12.4220 x=1.0885 y=-0.2537 z=0.7851 qw=0.9948 qx=-0.0055 qy=-0.0036 qz=-0.1012 vx=0.3443 vy=0.0134 vz=-0.0710 left_contact=1 right_contact=1
+[telemetry] t=12.5220 x=1.1214 y=-0.2527 z=0.7854 qw=0.9946 qx=-0.0126 qy=-0.0023 qz=-0.1027 vx=0.3235 vy=-0.0329 vz=0.0452 left_contact=1 right_contact=1
+[telemetry] t=12.6220 x=1.1528 y=-0.2586 z=0.7884 qw=0.9944 qx=-0.0131 qy=-0.0029 qz=-0.1050 vx=0.3057 vy=-0.1251 vz=0.0033 left_contact=1 right_contact=0
+[telemetry] t=12.7220 x=1.1831 y=-0.2717 z=0.7837 qw=0.9945 qx=0.0011 qy=0.0038 qz=-0.1047 vx=0.3103 vy=-0.1558 vz=-0.1146 left_contact=1 right_contact=1
+[telemetry] t=12.8220 x=1.2136 y=-0.2867 z=0.7855 qw=0.9950 qx=0.0097 qy=0.0021 qz=-0.0998 vx=0.3133 vy=-0.1300 vz=0.0747 left_contact=0 right_contact=1
+[telemetry] t=12.9220 x=1.2456 y=-0.2947 z=0.7886 qw=0.9947 qx=0.0101 qy=-0.0019 qz=-0.1027 vx=0.3118 vy=-0.0369 vz=-0.0144 left_contact=0 right_contact=1
+[telemetry] t=13.0220 x=1.2795 y=-0.2979 z=0.7831 qw=0.9947 qx=-0.0040 qy=0.0006 qz=-0.1025 vx=0.3529 vy=-0.0356 vz=-0.0694 left_contact=1 right_contact=1
+[telemetry] t=13.1220 x=1.3119 y=-0.2998 z=0.7851 qw=0.9941 qx=-0.0102 qy=0.0015 qz=-0.1077 vx=0.3093 vy=-0.0180 vz=0.0598 left_contact=1 right_contact=0
+[telemetry] t=13.2220 x=1.3438 y=-0.3080 z=0.7875 qw=0.9942 qx=-0.0101 qy=-0.0041 qz=-0.1072 vx=0.3408 vy=-0.1395 vz=0.0011 left_contact=1 right_contact=0
+[telemetry] t=13.3220 x=1.3736 y=-0.3195 z=0.7824 qw=0.9943 qx=0.0052 qy=-0.0029 qz=-0.1062 vx=0.3010 vy=-0.1014 vz=0.0117 left_contact=1 right_contact=1
+[telemetry] t=13.4220 x=1.4023 y=-0.3314 z=0.7874 qw=0.9946 qx=0.0070 qy=-0.0051 qz=-0.1032 vx=0.3092 vy=-0.0589 vz=0.0427 left_contact=0 right_contact=1
+[telemetry] t=13.5220 x=1.4354 y=-0.3343 z=0.7875 qw=0.9950 qx=0.0036 qy=-0.0074 qz=-0.0999 vx=0.3405 vy=-0.0010 vz=-0.0504 left_contact=0 right_contact=1
+[telemetry] t=13.6220 x=1.4692 y=-0.3362 z=0.7838 qw=0.9946 qx=-0.0067 qy=-0.0015 qz=-0.1031 vx=0.3268 vy=0.0178 vz=0.0291 left_contact=1 right_contact=1
+[telemetry] t=13.7220 x=1.5013 y=-0.3389 z=0.7880 qw=0.9944 qx=-0.0133 qy=-0.0034 qz=-0.1044 vx=0.3113 vy=-0.0643 vz=0.0233 left_contact=1 right_contact=0
+[telemetry] t=13.8220 x=1.5319 y=-0.3499 z=0.7867 qw=0.9946 qx=-0.0063 qy=0.0008 qz=-0.1038 vx=0.3047 vy=-0.1216 vz=-0.0866 left_contact=1 right_contact=0
+[telemetry] t=13.9220 x=1.5626 y=-0.3631 z=0.7829 qw=0.9948 qx=0.0067 qy=0.0015 qz=-0.1013 vx=0.2772 vy=-0.1278 vz=0.0708 left_contact=1 right_contact=1
+[telemetry] t=14.0220 x=1.5933 y=-0.3715 z=0.7884 qw=0.9948 qx=0.0106 qy=-0.0034 qz=-0.1014 vx=0.3196 vy=-0.0485 vz=0.0143 left_contact=0 right_contact=1
+[telemetry] t=14.1220 x=1.6256 y=-0.3738 z=0.7850 qw=0.9948 qx=-0.0037 qy=-0.0038 qz=-0.1018 vx=0.3222 vy=-0.0071 vz=-0.0720 left_contact=1 right_contact=1
+[telemetry] t=14.2220 x=1.6578 y=-0.3749 z=0.7844 qw=0.9941 qx=-0.0097 qy=-0.0003 qz=-0.1077 vx=0.2882 vy=-0.0001 vz=0.0532 left_contact=1 right_contact=1
+[telemetry] t=14.3220 x=1.6872 y=-0.3788 z=0.7875 qw=0.9942 qx=-0.0109 qy=-0.0062 qz=-0.1070 vx=0.2901 vy=-0.0974 vz=0.0096 left_contact=1 right_contact=0
+[telemetry] t=14.4220 x=1.7148 y=-0.3916 z=0.7842 qw=0.9944 qx=0.0038 qy=-0.0042 qz=-0.1058 vx=0.2848 vy=-0.1268 vz=-0.0882 left_contact=1 right_contact=1
+[telemetry] t=14.5220 x=1.7423 y=-0.4051 z=0.7853 qw=0.9943 qx=0.0092 qy=-0.0055 qz=-0.1060 vx=0.2776 vy=-0.1338 vz=0.0652 left_contact=1 right_contact=1
+[telemetry] t=14.6220 x=1.7727 y=-0.4128 z=0.7889 qw=0.9947 qx=0.0099 qy=-0.0107 qz=-0.1022 vx=0.3163 vy=-0.0359 vz=-0.0054 left_contact=0 right_contact=1
+[telemetry] t=14.7220 x=1.8062 y=-0.4142 z=0.7844 qw=0.9949 qx=-0.0044 qy=-0.0055 qz=-0.1003 vx=0.3471 vy=-0.0216 vz=-0.0581 left_contact=1 right_contact=1
+[telemetry] t=14.8220 x=1.8390 y=-0.4135 z=0.7856 qw=0.9945 qx=-0.0117 qy=-0.0016 qz=-0.1043 vx=0.3118 vy=0.0002 vz=0.0538 left_contact=1 right_contact=1
+[telemetry] t=14.9220 x=1.8709 y=-0.4180 z=0.7886 qw=0.9944 qx=-0.0134 qy=-0.0062 qz=-0.1046 vx=0.3029 vy=-0.1120 vz=-0.0032 left_contact=1 right_contact=0
+[telemetry] t=15.0220 x=1.8995 y=-0.4293 z=0.7835 qw=0.9950 qx=0.0029 qy=0.0019 qz=-0.0997 vx=0.2969 vy=-0.1339 vz=-0.0977 left_contact=1 right_contact=1
+[telemetry] t=15.1220 x=1.9290 y=-0.4412 z=0.7868 qw=0.9954 qx=0.0061 qy=-0.0002 qz=-0.0960 vx=0.2968 vy=-0.1098 vz=0.0620 left_contact=1 right_contact=1
+[telemetry] t=15.2220 x=1.9610 y=-0.4449 z=0.7882 qw=0.9954 qx=0.0047 qy=-0.0061 qz=-0.0951 vx=0.3358 vy=0.0048 vz=-0.0198 left_contact=0 right_contact=1
+[telemetry] t=15.3220 x=1.9948 y=-0.4446 z=0.7833 qw=0.9955 qx=-0.0082 qy=-0.0013 qz=-0.0948 vx=0.3331 vy=-0.0048 vz=-0.0135 left_contact=1 right_contact=1
+[telemetry] t=15.4220 x=2.0272 y=-0.4435 z=0.7869 qw=0.9953 qx=-0.0144 qy=-0.0020 qz=-0.0957 vx=0.3286 vy=-0.0130 vz=0.0449 left_contact=1 right_contact=0
+[telemetry] t=15.5220 x=2.0581 y=-0.4508 z=0.7884 qw=0.9952 qx=-0.0124 qy=-0.0039 qz=-0.0970 vx=0.3126 vy=-0.0951 vz=-0.0219 left_contact=1 right_contact=0
+[telemetry] t=15.6220 x=2.0897 y=-0.4628 z=0.7819 qw=0.9953 qx=0.0027 qy=-0.0015 qz=-0.0973 vx=0.3134 vy=-0.1365 vz=-0.0117 left_contact=1 right_contact=1
+[telemetry] t=15.7220 x=2.1200 y=-0.4747 z=0.7873 qw=0.9956 qx=0.0088 qy=-0.0034 qz=-0.0929 vx=0.3139 vy=-0.0745 vz=0.0519 left_contact=0 right_contact=1
+[telemetry] t=15.8220 x=2.1530 y=-0.4785 z=0.7880 qw=0.9954 qx=0.0060 qy=-0.0053 qz=-0.0952 vx=0.3553 vy=0.0021 vz=-0.0323 left_contact=0 right_contact=1
+[telemetry] t=15.9220 x=2.1874 y=-0.4790 z=0.7826 qw=0.9954 qx=-0.0064 qy=0.0002 qz=-0.0954 vx=0.3361 vy=0.0002 vz=0.0062 left_contact=1 right_contact=1
+[telemetry] t=16.0220 x=2.2199 y=-0.4803 z=0.7869 qw=0.9951 qx=-0.0131 qy=-0.0031 qz=-0.0980 vx=0.3277 vy=-0.0617 vz=0.0377 left_contact=1 right_contact=0
+[telemetry] t=16.1240 x=2.2507 y=-0.4904 z=0.7882 qw=0.9950 qx=-0.0099 qy=-0.0033 qz=-0.0994 vx=0.2929 vy=-0.1443 vz=-0.0178 left_contact=1 right_contact=0
+[telemetry] t=16.2260 x=2.2823 y=-0.5047 z=0.7819 qw=0.9950 qx=0.0074 qy=-0.0005 qz=-0.0999 vx=0.2977 vy=-0.1643 vz=0.0127 left_contact=1 right_contact=1
+[telemetry] t=16.3280 x=2.3133 y=-0.5172 z=0.7879 qw=0.9953 qx=0.0102 qy=-0.0044 qz=-0.0963 vx=0.3088 vy=-0.0767 vz=0.0416 left_contact=0 right_contact=1
+[telemetry] t=16.4300 x=2.3476 y=-0.5217 z=0.7866 qw=0.9952 qx=0.0035 qy=-0.0052 qz=-0.0978 vx=0.3413 vy=-0.0059 vz=-0.0774 left_contact=0 right_contact=1
+[telemetry] t=16.5320 x=2.3823 y=-0.5235 z=0.7829 qw=0.9952 qx=-0.0079 qy=0.0019 qz=-0.0980 vx=0.3575 vy=0.0093 vz=0.0449 left_contact=1 right_contact=1
+[telemetry] t=16.6340 x=2.4156 y=-0.5270 z=0.7873 qw=0.9949 qx=-0.0115 qy=-0.0018 qz=-0.1007 vx=0.2974 vy=-0.0772 vz=0.0205 left_contact=1 right_contact=0
+[telemetry] t=16.7360 x=2.4467 y=-0.5391 z=0.7862 qw=0.9950 qx=-0.0001 qy=-0.0008 qz=-0.0995 vx=0.2984 vy=-0.1625 vz=-0.0827 left_contact=1 right_contact=0
+[telemetry] t=16.8380 x=2.4761 y=-0.5531 z=0.7843 qw=0.9952 qx=0.0081 qy=-0.0018 qz=-0.0971 vx=0.2784 vy=-0.1019 vz=0.0582 left_contact=1 right_contact=1
+[telemetry] t=16.9400 x=2.5070 y=-0.5608 z=0.7884 qw=0.9954 qx=0.0100 qy=-0.0080 qz=-0.0951 vx=0.3343 vy=-0.0328 vz=0.0064 left_contact=0 right_contact=1
+[telemetry] t=17.0420 x=2.5417 y=-0.5628 z=0.7843 qw=0.9955 qx=-0.0032 qy=-0.0033 qz=-0.0952 vx=0.3467 vy=0.0022 vz=-0.0765 left_contact=1 right_contact=1
+[telemetry] t=17.1440 x=2.5754 y=-0.5626 z=0.7854 qw=0.9949 qx=-0.0114 qy=0.0007 qz=-0.1004 vx=0.3151 vy=0.0031 vz=0.0620 left_contact=1 right_contact=1
+[telemetry] t=17.2460 x=2.6072 y=-0.5657 z=0.7877 qw=0.9951 qx=-0.0122 qy=-0.0055 qz=-0.0984 vx=0.2955 vy=-0.0731 vz=-0.0028 left_contact=1 right_contact=0
+[telemetry] t=17.3480 x=2.6386 y=-0.5762 z=0.7827 qw=0.9951 qx=0.0046 qy=-0.0042 qz=-0.0982 vx=0.3202 vy=-0.1070 vz=-0.0830 left_contact=1 right_contact=1
+[telemetry] t=17.4500 x=2.6687 y=-0.5888 z=0.7854 qw=0.9949 qx=0.0083 qy=-0.0052 qz=-0.1002 vx=0.2950 vy=-0.0984 vz=0.0642 left_contact=1 right_contact=1
+[telemetry] t=17.5520 x=2.7000 y=-0.5929 z=0.7882 qw=0.9954 qx=0.0092 qy=-0.0096 qz=-0.0949 vx=0.3228 vy=-0.0168 vz=-0.0131 left_contact=0 right_contact=1
+[telemetry] t=17.6540 x=2.7353 y=-0.5926 z=0.7836 qw=0.9958 qx=-0.0064 qy=-0.0064 qz=-0.0912 vx=0.3428 vy=0.0083 vz=-0.0746 left_contact=1 right_contact=1
+[telemetry] t=17.7560 x=2.7687 y=-0.5929 z=0.7857 qw=0.9953 qx=-0.0119 qy=-0.0060 qz=-0.0962 vx=0.3283 vy=-0.0371 vz=0.0500 left_contact=1 right_contact=0
+[telemetry] t=17.8580 x=2.8005 y=-0.6010 z=0.7888 qw=0.9953 qx=-0.0109 qy=-0.0068 qz=-0.0962 vx=0.2977 vy=-0.1330 vz=-0.0044 left_contact=1 right_contact=0
+[telemetry] t=17.9600 x=2.8315 y=-0.6147 z=0.7823 qw=0.9952 qx=0.0068 qy=-0.0021 qz=-0.0978 vx=0.3147 vy=-0.1320 vz=-0.0232 left_contact=1 right_contact=1
+[telemetry] t=18.0620 x=2.8613 y=-0.6280 z=0.7873 qw=0.9954 qx=0.0111 qy=-0.0036 qz=-0.0947 vx=0.3294 vy=-0.0894 vz=0.0597 left_contact=0 right_contact=1
+[telemetry] t=18.1640 x=2.8953 y=-0.6333 z=0.7883 qw=0.9955 qx=0.0102 qy=-0.0070 qz=-0.0944 vx=0.3579 vy=-0.0480 vz=-0.0276 left_contact=0 right_contact=1
+[telemetry] t=18.2660 x=2.9312 y=-0.6351 z=0.7827 qw=0.9957 qx=-0.0045 qy=0.0018 qz=-0.0922 vx=0.3348 vy=0.0001 vz=-0.0041 left_contact=1 right_contact=1
+[telemetry] t=18.3680 x=2.9658 y=-0.6345 z=0.7870 qw=0.9955 qx=-0.0133 qy=-0.0027 qz=-0.0935 vx=0.3272 vy=-0.0140 vz=0.0255 left_contact=1 right_contact=0
+[telemetry] t=18.4700 x=2.9979 y=-0.6422 z=0.7872 qw=0.9955 qx=-0.0079 qy=-0.0045 qz=-0.0943 vx=0.2918 vy=-0.1068 vz=-0.0508 left_contact=1 right_contact=0
+[telemetry] t=18.5720 x=3.0296 y=-0.6521 z=0.7829 qw=0.9954 qx=0.0048 qy=-0.0030 qz=-0.0952 vx=0.2953 vy=-0.1248 vz=0.0533 left_contact=1 right_contact=1
+[telemetry] t=18.6740 x=3.0606 y=-0.6598 z=0.7881 qw=0.9958 qx=0.0075 qy=-0.0068 qz=-0.0910 vx=0.3200 vy=-0.0290 vz=0.0298 left_contact=0 right_contact=1
+[telemetry] t=18.7760 x=3.0946 y=-0.6587 z=0.7859 qw=0.9957 qx=-0.0032 qy=-0.0077 qz=-0.0919 vx=0.3358 vy=0.0239 vz=-0.0820 left_contact=1 right_contact=1
+[telemetry] t=18.8780 x=3.1285 y=-0.6569 z=0.7853 qw=0.9958 qx=-0.0136 qy=-0.0039 qz=-0.0905 vx=0.3407 vy=0.0104 vz=0.0543 left_contact=1 right_contact=1
+[telemetry] t=18.9800 x=3.1612 y=-0.6594 z=0.7892 qw=0.9955 qx=-0.0156 qy=-0.0073 qz=-0.0934 vx=0.3070 vy=-0.0618 vz=0.0072 left_contact=1 right_contact=0
+[telemetry] t=19.0820 x=3.1921 y=-0.6705 z=0.7863 qw=0.9955 qx=-0.0053 qy=-0.0014 qz=-0.0941 vx=0.3104 vy=-0.1154 vz=-0.0949 left_contact=1 right_contact=0
+[telemetry] t=19.1840 x=3.2234 y=-0.6838 z=0.7851 qw=0.9958 qx=0.0056 qy=0.0020 qz=-0.0912 vx=0.3055 vy=-0.1107 vz=0.0788 left_contact=1 right_contact=1
+[telemetry] t=19.2860 x=3.2569 y=-0.6909 z=0.7887 qw=0.9957 qx=0.0099 qy=-0.0029 qz=-0.0916 vx=0.3468 vy=-0.0268 vz=-0.0102 left_contact=0 right_contact=1
+[telemetry] t=19.3880 x=3.2928 y=-0.6923 z=0.7831 qw=0.9958 qx=-0.0037 qy=0.0005 qz=-0.0912 vx=0.3627 vy=-0.0268 vz=-0.0717 left_contact=1 right_contact=1
+[telemetry] t=19.4900 x=3.3272 y=-0.6923 z=0.7852 qw=0.9957 qx=-0.0103 qy=0.0017 qz=-0.0924 vx=0.3276 vy=0.0025 vz=0.0523 left_contact=1 right_contact=1
+[telemetry] t=19.5920 x=3.3600 y=-0.6976 z=0.7879 qw=0.9955 qx=-0.0095 qy=-0.0037 qz=-0.0944 vx=0.2793 vy=-0.0877 vz=-0.0004 left_contact=1 right_contact=0
+[telemetry] t=19.6940 x=3.3902 y=-0.7089 z=0.7825 qw=0.9957 qx=0.0061 qy=0.0003 qz=-0.0919 vx=0.3087 vy=-0.1107 vz=-0.0297 left_contact=1 right_contact=1
+[telemetry] t=19.7960 x=3.4199 y=-0.7222 z=0.7865 qw=0.9959 qx=0.0085 qy=-0.0008 qz=-0.0901 vx=0.3074 vy=-0.0871 vz=0.0507 left_contact=0 right_contact=1
+[telemetry] t=19.8980 x=3.4528 y=-0.7263 z=0.7880 qw=0.9959 qx=0.0065 qy=-0.0054 qz=-0.0904 vx=0.3349 vy=-0.0204 vz=-0.0243 left_contact=0 right_contact=1
+[telemetry] t=20.0000 x=3.4864 y=-0.7269 z=0.7834 qw=0.9960 qx=-0.0072 qy=0.0006 qz=-0.0893 vx=0.3099 vy=0.0184 vz=0.0094 left_contact=1 right_contact=1
+[telemetry] t=20.1020 x=3.5193 y=-0.7296 z=0.7876 qw=0.9958 qx=-0.0123 qy=-0.0025 qz=-0.0906 vx=0.3405 vy=-0.0454 vz=0.0473 left_contact=1 right_contact=0
+[telemetry] t=20.2040 x=3.5505 y=-0.7387 z=0.7865 qw=0.9958 qx=-0.0058 qy=-0.0022 qz=-0.0913 vx=0.3067 vy=-0.1021 vz=-0.0644 left_contact=1 right_contact=0
+[telemetry] t=20.3060 x=3.5805 y=-0.7504 z=0.7839 qw=0.9961 qx=0.0054 qy=-0.0005 qz=-0.0884 vx=0.2754 vy=-0.1438 vz=0.0737 left_contact=1 right_contact=1
+[telemetry] t=20.4080 x=3.6109 y=-0.7586 z=0.7890 qw=0.9963 qx=0.0105 qy=-0.0060 qz=-0.0853 vx=0.3027 vy=-0.0356 vz=0.0134 left_contact=0 right_contact=1
+[telemetry] t=20.5100 x=3.6440 y=-0.7597 z=0.7862 qw=0.9957 qx=-0.0009 qy=-0.0037 qz=-0.0931 vx=0.3119 vy=0.0246 vz=-0.0720 left_contact=1 right_contact=1
+[telemetry] t=20.6120 x=3.6753 y=-0.7590 z=0.7856 qw=0.9953 qx=-0.0095 qy=0.0016 qz=-0.0968 vx=0.2811 vy=-0.0062 vz=0.0521 left_contact=1 right_contact=1
+[telemetry] t=20.7140 x=3.7065 y=-0.7642 z=0.7888 qw=0.9954 qx=-0.0114 qy=-0.0021 qz=-0.0954 vx=0.3080 vy=-0.0955 vz=0.0051 left_contact=1 right_contact=0
+[telemetry] t=20.8160 x=3.7374 y=-0.7753 z=0.7831 qw=0.9953 qx=0.0076 qy=-0.0001 qz=-0.0968 vx=0.3103 vy=-0.1172 vz=-0.0990 left_contact=1 right_contact=1
+[telemetry] t=20.9180 x=3.7678 y=-0.7873 z=0.7858 qw=0.9954 qx=0.0094 qy=-0.0030 qz=-0.0953 vx=0.3054 vy=-0.0779 vz=0.0587 left_contact=0 right_contact=1
+[telemetry] t=21.0200 x=3.8007 y=-0.7917 z=0.7883 qw=0.9956 qx=0.0081 qy=-0.0099 qz=-0.0933 vx=0.3405 vy=-0.0152 vz=-0.0176 left_contact=0 right_contact=1
+[telemetry] t=21.1220 x=3.8361 y=-0.7934 z=0.7824 qw=0.9958 qx=-0.0067 qy=-0.0032 qz=-0.0908 vx=0.3476 vy=-0.0291 vz=-0.0227 left_contact=1 right_contact=1
+[telemetry] t=21.2240 x=3.8708 y=-0.7951 z=0.7862 qw=0.9956 qx=-0.0098 qy=-0.0046 qz=-0.0930 vx=0.3526 vy=-0.0575 vz=0.0452 left_contact=1 right_contact=0
+[telemetry] t=21.3260 x=3.9034 y=-0.8051 z=0.7881 qw=0.9955 qx=-0.0070 qy=-0.0043 qz=-0.0942 vx=0.3110 vy=-0.1589 vz=-0.0274 left_contact=1 right_contact=0
+[telemetry] t=21.4280 x=3.9361 y=-0.8188 z=0.7820 qw=0.9958 qx=0.0079 qy=-0.0004 qz=-0.0911 vx=0.3054 vy=-0.1544 vz=0.0319 left_contact=1 right_contact=1
+[telemetry] t=21.5300 x=3.9672 y=-0.8325 z=0.7889 qw=0.9955 qx=0.0154 qy=-0.0019 qz=-0.0938 vx=0.2833 vy=-0.0433 vz=0.0126 left_contact=0 right_contact=1
+[telemetry] t=21.6320 x=4.0002 y=-0.8362 z=0.7884 qw=0.9953 qx=0.0095 qy=-0.0022 qz=-0.0959 vx=0.3383 vy=0.0079 vz=-0.0347 left_contact=0 right_contact=1
+[telemetry] t=21.7340 x=4.0339 y=-0.8359 z=0.7824 qw=0.9956 qx=-0.0043 qy=0.0022 qz=-0.0939 vx=0.3263 vy=0.0247 vz=0.0068 left_contact=1 right_contact=1
+[telemetry] t=21.8360 x=4.0669 y=-0.8370 z=0.7869 qw=0.9955 qx=-0.0102 qy=-0.0017 qz=-0.0938 vx=0.3325 vy=-0.0417 vz=0.0337 left_contact=1 right_contact=0
+[telemetry] t=21.9380 x=4.0989 y=-0.8471 z=0.7859 qw=0.9953 qx=-0.0019 qy=-0.0014 qz=-0.0971 vx=0.3021 vy=-0.1218 vz=-0.0774 left_contact=1 right_contact=0
+[telemetry] t=22.0400 x=4.1298 y=-0.8590 z=0.7840 qw=0.9954 qx=0.0057 qy=-0.0007 qz=-0.0956 vx=0.2777 vy=-0.1124 vz=0.0611 left_contact=1 right_contact=1
+[telemetry] t=22.1420 x=4.1619 y=-0.8661 z=0.7885 qw=0.9956 qx=0.0075 qy=-0.0054 qz=-0.0936 vx=0.3227 vy=-0.0284 vz=0.0040 left_contact=0 right_contact=1
+[telemetry] t=22.2440 x=4.1966 y=-0.8666 z=0.7834 qw=0.9957 qx=-0.0082 qy=-0.0016 qz=-0.0925 vx=0.3396 vy=-0.0155 vz=-0.0607 left_contact=1 right_contact=1
+[telemetry] t=22.3460 x=4.2302 y=-0.8676 z=0.7858 qw=0.9953 qx=-0.0126 qy=-0.0004 qz=-0.0961 vx=0.3153 vy=-0.0263 vz=0.0476 left_contact=1 right_contact=1
+[telemetry] t=22.4480 x=4.2628 y=-0.8745 z=0.7881 qw=0.9954 qx=-0.0120 qy=-0.0035 qz=-0.0955 vx=0.2985 vy=-0.1106 vz=-0.0095 left_contact=1 right_contact=0
+[telemetry] t=22.5500 x=4.2939 y=-0.8862 z=0.7820 qw=0.9953 qx=0.0048 qy=0.0010 qz=-0.0965 vx=0.3280 vy=-0.0986 vz=-0.0133 left_contact=1 right_contact=1
+[telemetry] t=22.6520 x=4.3246 y=-0.8980 z=0.7875 qw=0.9956 qx=0.0090 qy=-0.0019 qz=-0.0930 vx=0.3184 vy=-0.0605 vz=0.0447 left_contact=0 right_contact=1
+[telemetry] t=22.7540 x=4.3584 y=-0.9012 z=0.7870 qw=0.9956 qx=0.0038 qy=-0.0065 qz=-0.0932 vx=0.3454 vy=0.0215 vz=-0.0613 left_contact=0 right_contact=1
+[telemetry] t=22.8560 x=4.3921 y=-0.9032 z=0.7828 qw=0.9958 qx=-0.0077 qy=-0.0006 qz=-0.0915 vx=0.3276 vy=-0.0093 vz=0.0366 left_contact=1 right_contact=1
+[telemetry] t=22.9580 x=4.4232 y=-0.9077 z=0.7876 qw=0.9952 qx=-0.0113 qy=-0.0024 qz=-0.0969 vx=0.2955 vy=-0.0766 vz=0.0068 left_contact=1 right_contact=0
+[telemetry] t=23.0600 x=4.4542 y=-0.9199 z=0.7862 qw=0.9953 qx=-0.0024 qy=-0.0028 qz=-0.0972 vx=0.3006 vy=-0.1464 vz=-0.0708 left_contact=1 right_contact=0
+[telemetry] t=23.1620 x=4.4850 y=-0.9346 z=0.7824 qw=0.9952 qx=0.0101 qy=-0.0025 qz=-0.0975 vx=0.2703 vy=-0.1413 vz=0.0604 left_contact=1 right_contact=1
+[telemetry] t=23.2640 x=4.5150 y=-0.9451 z=0.7882 qw=0.9952 qx=0.0159 qy=-0.0063 qz=-0.0960 vx=0.3065 vy=-0.0588 vz=0.0362 left_contact=0 right_contact=1
+[telemetry] t=23.3660 x=4.5490 y=-0.9488 z=0.7871 qw=0.9953 qx=0.0065 qy=-0.0055 qz=-0.0965 vx=0.3441 vy=-0.0185 vz=-0.0711 left_contact=0 right_contact=1
+[telemetry] t=23.4680 x=4.5831 y=-0.9502 z=0.7834 qw=0.9953 qx=-0.0048 qy=0.0007 qz=-0.0972 vx=0.3385 vy=0.0198 vz=0.0456 left_contact=1 right_contact=1
+[telemetry] t=23.5700 x=4.6171 y=-0.9526 z=0.7882 qw=0.9952 qx=-0.0094 qy=-0.0081 qz=-0.0967 vx=0.3236 vy=-0.0846 vz=0.0130 left_contact=1 right_contact=0
+[telemetry] t=23.6720 x=4.6487 y=-0.9629 z=0.7854 qw=0.9953 qx=0.0001 qy=-0.0056 qz=-0.0971 vx=0.2934 vy=-0.1154 vz=-0.0868 left_contact=1 right_contact=0
+[telemetry] t=23.7740 x=4.6789 y=-0.9769 z=0.7839 qw=0.9953 qx=0.0087 qy=-0.0015 qz=-0.0965 vx=0.2727 vy=-0.1648 vz=0.0704 left_contact=1 right_contact=1
+[telemetry] t=23.8760 x=4.7106 y=-0.9854 z=0.7890 qw=0.9953 qx=0.0123 qy=-0.0052 qz=-0.0958 vx=0.3181 vy=-0.0568 vz=0.0073 left_contact=0 right_contact=1
+[telemetry] t=23.9780 x=4.7451 y=-0.9874 z=0.7852 qw=0.9953 qx=-0.0010 qy=-0.0031 qz=-0.0964 vx=0.3393 vy=-0.0107 vz=-0.0757 left_contact=1 right_contact=1
+[telemetry] t=24.0800 x=4.7792 y=-0.9872 z=0.7845 qw=0.9951 qx=-0.0098 qy=0.0002 qz=-0.0985 vx=0.3202 vy=-0.0021 vz=0.0526 left_contact=1 right_contact=1
+[telemetry] t=24.1820 x=4.8131 y=-0.9913 z=0.7885 qw=0.9951 qx=-0.0114 qy=-0.0075 qz=-0.0984 vx=0.3099 vy=-0.0323 vz=0.0190 left_contact=1 right_contact=0
+[telemetry] t=24.2840 x=4.8445 y=-1.0023 z=0.7839 qw=0.9950 qx=0.0039 qy=-0.0027 qz=-0.0994 vx=0.3149 vy=-0.1356 vz=-0.1125 left_contact=1 right_contact=1
+[telemetry] t=24.3860 x=4.8754 y=-1.0151 z=0.7852 qw=0.9950 qx=0.0092 qy=-0.0021 qz=-0.0993 vx=0.3109 vy=-0.0844 vz=0.0615 left_contact=1 right_contact=1
+[telemetry] t=24.4880 x=4.9083 y=-1.0208 z=0.7887 qw=0.9952 qx=0.0091 qy=-0.0063 qz=-0.0972 vx=0.3450 vy=-0.0323 vz=-0.0089 left_contact=0 right_contact=1
+[telemetry] t=24.5900 x=4.9438 y=-1.0219 z=0.7831 qw=0.9955 qx=-0.0072 qy=-0.0006 qz=-0.0950 vx=0.3510 vy=-0.0116 vz=-0.0429 left_contact=1 right_contact=1
+[telemetry] t=24.6920 x=4.9776 y=-1.0223 z=0.7860 qw=0.9951 qx=-0.0133 qy=-0.0008 qz=-0.0979 vx=0.3319 vy=-0.0063 vz=0.0424 left_contact=1 right_contact=0
+[telemetry] t=24.7940 x=5.0101 y=-1.0295 z=0.7881 qw=0.9951 qx=-0.0119 qy=-0.0047 qz=-0.0976 vx=0.3114 vy=-0.1112 vz=0.0017 left_contact=1 right_contact=0
+[telemetry] t=24.8960 x=5.0411 y=-1.0423 z=0.7820 qw=0.9954 qx=0.0067 qy=0.0001 qz=-0.0960 vx=0.3093 vy=-0.1167 vz=-0.0145 left_contact=1 right_contact=1
+[telemetry] t=24.9980 x=5.0713 y=-1.0525 z=0.7871 qw=0.9956 qx=0.0080 qy=-0.0028 qz=-0.0935 vx=0.3216 vy=-0.0638 vz=0.0440 left_contact=0 right_contact=1
+[telemetry] t=25.1000 x=5.1042 y=-1.0540 z=0.7875 qw=0.9955 qx=0.0048 qy=-0.0077 qz=-0.0938 vx=0.3254 vy=0.0078 vz=-0.0288 left_contact=0 right_contact=1
+[telemetry] t=25.2020 x=5.1376 y=-1.0522 z=0.7827 qw=0.9956 qx=-0.0093 qy=-0.0016 qz=-0.0932 vx=0.3115 vy=0.0211 vz=0.0129 left_contact=1 right_contact=1
+[telemetry] t=25.3040 x=5.1697 y=-1.0520 z=0.7871 qw=0.9954 qx=-0.0167 qy=-0.0055 qz=-0.0947 vx=0.3282 vy=-0.0617 vz=0.0286 left_contact=1 right_contact=0
+[telemetry] t=25.4060 x=5.2011 y=-1.0611 z=0.7876 qw=0.9954 qx=-0.0100 qy=-0.0058 qz=-0.0952 vx=0.2948 vy=-0.1188 vz=-0.0427 left_contact=1 right_contact=0
+[telemetry] t=25.5080 x=5.2327 y=-1.0735 z=0.7827 qw=0.9952 qx=0.0039 qy=-0.0030 qz=-0.0980 vx=0.2909 vy=-0.1524 vz=0.0353 left_contact=1 right_contact=1
+[telemetry] t=25.6100 x=5.2632 y=-1.0829 z=0.7886 qw=0.9956 qx=0.0090 qy=-0.0073 qz=-0.0926 vx=0.3228 vy=-0.0435 vz=0.0159 left_contact=0 right_contact=1
+[telemetry] t=25.7120 x=5.2976 y=-1.0865 z=0.7854 qw=0.9960 qx=-0.0036 qy=-0.0020 qz=-0.0895 vx=0.3483 vy=-0.0151 vz=-0.0687 left_contact=1 right_contact=1
+[telemetry] t=25.8140 x=5.3327 y=-1.0886 z=0.7853 qw=0.9957 qx=-0.0103 qy=0.0035 qz=-0.0921 vx=0.3406 vy=-0.0386 vz=0.0478 left_contact=1 right_contact=1
+[telemetry] t=25.9160 x=5.3680 y=-1.0947 z=0.7881 qw=0.9957 qx=-0.0087 qy=-0.0010 qz=-0.0920 vx=0.3239 vy=-0.0966 vz=-0.0074 left_contact=1 right_contact=0
+[telemetry] t=26.0180 x=5.4017 y=-1.1067 z=0.7810 qw=0.9955 qx=0.0096 qy=0.0037 qz=-0.0939 vx=0.3545 vy=-0.0787 vz=-0.0383 left_contact=1 right_contact=1
+[telemetry] t=26.1200 x=5.4344 y=-1.1182 z=0.7873 qw=0.9958 qx=0.0137 qy=0.0005 qz=-0.0909 vx=0.3315 vy=-0.0610 vz=0.0727 left_contact=0 right_contact=1
+[telemetry] t=26.2220 x=5.4681 y=-1.1227 z=0.7886 qw=0.9958 qx=0.0108 qy=-0.0040 qz=-0.0913 vx=0.3537 vy=-0.0097 vz=-0.0210 left_contact=0 right_contact=1
+[telemetry] t=26.3240 x=5.5032 y=-1.1233 z=0.7823 qw=0.9958 qx=-0.0066 qy=0.0014 qz=-0.0908 vx=0.3208 vy=0.0020 vz=-0.0361 left_contact=1 right_contact=1
+[telemetry] t=26.4260 x=5.5360 y=-1.1246 z=0.7855 qw=0.9955 qx=-0.0098 qy=-0.0008 qz=-0.0942 vx=0.3205 vy=-0.0602 vz=0.0388 left_contact=1 right_contact=0
+[telemetry] t=26.5280 x=5.5681 y=-1.1344 z=0.7869 qw=0.9956 qx=-0.0046 qy=-0.0030 qz=-0.0932 vx=0.2992 vy=-0.1453 vz=-0.0355 left_contact=1 right_contact=0
+[telemetry] t=26.6300 x=5.5999 y=-1.1480 z=0.7822 qw=0.9954 qx=0.0088 qy=-0.0019 qz=-0.0952 vx=0.2966 vy=-0.1564 vz=0.0376 left_contact=1 right_contact=1
+[telemetry] t=26.7320 x=5.6301 y=-1.1585 z=0.7882 qw=0.9955 qx=0.0123 qy=-0.0056 qz=-0.0935 vx=0.3180 vy=-0.0564 vz=0.0370 left_contact=0 right_contact=1
+[telemetry] t=26.8340 x=5.6641 y=-1.1606 z=0.7865 qw=0.9955 qx=0.0032 qy=-0.0073 qz=-0.0945 vx=0.3476 vy=0.0160 vz=-0.0782 left_contact=0 right_contact=1
+[telemetry] t=26.9360 x=5.6986 y=-1.1612 z=0.7825 qw=0.9956 qx=-0.0078 qy=-0.0012 qz=-0.0939 vx=0.3490 vy=-0.0150 vz=0.0490 left_contact=1 right_contact=1
+[telemetry] t=27.0380 x=5.7330 y=-1.1642 z=0.7876 qw=0.9954 qx=-0.0115 qy=-0.0068 qz=-0.0944 vx=0.3210 vy=-0.0702 vz=0.0278 left_contact=1 right_contact=0
+[telemetry] t=27.1400 x=5.7638 y=-1.1749 z=0.7859 qw=0.9955 qx=-0.0006 qy=-0.0030 qz=-0.0948 vx=0.2979 vy=-0.1626 vz=-0.1021 left_contact=1 right_contact=0
+[telemetry] t=27.2420 x=5.7952 y=-1.1867 z=0.7849 qw=0.9956 qx=0.0070 qy=-0.0027 qz=-0.0937 vx=0.2879 vy=-0.1123 vz=0.0636 left_contact=1 right_contact=1
+[telemetry] t=27.3440 x=5.8277 y=-1.1930 z=0.7890 qw=0.9958 qx=0.0087 qy=-0.0075 qz=-0.0909 vx=0.3254 vy=-0.0512 vz=0.0014 left_contact=0 right_contact=1
+[telemetry] t=27.4460 x=5.8636 y=-1.1938 z=0.7835 qw=0.9959 qx=-0.0056 qy=-0.0024 qz=-0.0903 vx=0.3503 vy=-0.0155 vz=-0.0546 left_contact=1 right_contact=1
+[telemetry] t=27.5480 x=5.8979 y=-1.1943 z=0.7856 qw=0.9955 qx=-0.0133 qy=0.0002 qz=-0.0936 vx=0.3322 vy=-0.0310 vz=0.0409 left_contact=1 right_contact=0
+[telemetry] t=27.6500 x=5.9317 y=-1.2008 z=0.7884 qw=0.9955 qx=-0.0131 qy=-0.0038 qz=-0.0933 vx=0.3235 vy=-0.0673 vz=0.0177 left_contact=1 right_contact=0
+[telemetry] t=27.7520 x=5.9624 y=-1.2155 z=0.7833 qw=0.9955 qx=0.0033 qy=0.0043 qz=-0.0941 vx=0.3114 vy=-0.1733 vz=-0.1050 left_contact=1 right_contact=1
+[telemetry] t=27.8540 x=5.9938 y=-1.2317 z=0.7853 qw=0.9957 qx=0.0096 qy=0.0038 qz=-0.0925 vx=0.3282 vy=-0.0730 vz=0.0748 left_contact=0 right_contact=1
+[telemetry] t=27.9560 x=6.0263 y=-1.2409 z=0.7891 qw=0.9955 qx=0.0138 qy=-0.0024 qz=-0.0937 vx=0.3343 vy=-0.0397 vz=-0.0038 left_contact=0 right_contact=1
+[telemetry] t=28.0580 x=6.0616 y=-1.2436 z=0.7844 qw=0.9955 qx=-0.0017 qy=-0.0006 qz=-0.0949 vx=0.3530 vy=-0.0075 vz=-0.0738 left_contact=1 right_contact=1
+[telemetry] t=28.1600 x=6.0960 y=-1.2444 z=0.7850 qw=0.9954 qx=-0.0078 qy=0.0003 qz=-0.0960 vx=0.3337 vy=-0.0290 vz=0.0508 left_contact=1 right_contact=1
+[telemetry] t=28.2620 x=6.1291 y=-1.2506 z=0.7880 qw=0.9953 qx=-0.0070 qy=-0.0052 qz=-0.0961 vx=0.3046 vy=-0.1003 vz=-0.0038 left_contact=1 right_contact=0
+[telemetry] t=28.3640 x=6.1610 y=-1.2630 z=0.7820 qw=0.9950 qx=0.0079 qy=-0.0018 qz=-0.0995 vx=0.3286 vy=-0.0966 vz=-0.0281 left_contact=1 right_contact=1
+[telemetry] t=28.4660 x=6.1920 y=-1.2746 z=0.7868 qw=0.9953 qx=0.0099 qy=-0.0030 qz=-0.0963 vx=0.3123 vy=-0.0689 vz=0.0502 left_contact=0 right_contact=1
+[telemetry] t=28.5680 x=6.2260 y=-1.2774 z=0.7875 qw=0.9955 qx=0.0069 qy=-0.0062 qz=-0.0947 vx=0.3360 vy=-0.0076 vz=-0.0445 left_contact=0 right_contact=1
+[telemetry] t=28.6700 x=6.2615 y=-1.2774 z=0.7830 qw=0.9954 qx=-0.0059 qy=0.0003 qz=-0.0961 vx=0.3407 vy=0.0150 vz=0.0189 left_contact=1 right_contact=1
+[telemetry] t=28.7720 x=6.2955 y=-1.2774 z=0.7875 qw=0.9954 qx=-0.0143 qy=-0.0034 qz=-0.0949 vx=0.3361 vy=-0.0314 vz=0.0269 left_contact=1 right_contact=0
+[telemetry] t=28.8740 x=6.3279 y=-1.2859 z=0.7879 qw=0.9954 qx=-0.0096 qy=-0.0035 qz=-0.0948 vx=0.3095 vy=-0.1013 vz=-0.0404 left_contact=1 right_contact=0
+[telemetry] t=28.9760 x=6.3602 y=-1.2976 z=0.7826 qw=0.9958 qx=0.0066 qy=-0.0000 qz=-0.0913 vx=0.2871 vy=-0.1305 vz=0.0265 left_contact=1 right_contact=1
+[telemetry] t=29.0780 x=6.3905 y=-1.3073 z=0.7890 qw=0.9955 qx=0.0100 qy=-0.0009 qz=-0.0944 vx=0.3124 vy=-0.0697 vz=0.0443 left_contact=0 right_contact=1
+[telemetry] t=29.1800 x=6.4251 y=-1.3101 z=0.7867 qw=0.9956 qx=0.0003 qy=-0.0050 qz=-0.0936 vx=0.3379 vy=0.0066 vz=-0.0861 left_contact=1 right_contact=1
+[telemetry] t=29.2820 x=6.4599 y=-1.3107 z=0.7843 qw=0.9956 qx=-0.0085 qy=-0.0017 qz=-0.0935 vx=0.3477 vy=-0.0094 vz=0.0479 left_contact=1 right_contact=1
+[telemetry] t=29.3840 x=6.4925 y=-1.3163 z=0.7881 qw=0.9953 qx=-0.0096 qy=-0.0060 qz=-0.0958 vx=0.3059 vy=-0.1213 vz=0.0144 left_contact=1 right_contact=0
+[telemetry] t=29.4860 x=6.5226 y=-1.3297 z=0.7830 qw=0.9952 qx=0.0060 qy=-0.0002 qz=-0.0975 vx=0.2982 vy=-0.1374 vz=-0.1192 left_contact=1 right_contact=1
+[telemetry] t=29.5880 x=6.5533 y=-1.3435 z=0.7851 qw=0.9957 qx=0.0121 qy=-0.0008 qz=-0.0922 vx=0.3027 vy=-0.1157 vz=0.0554 left_contact=0 right_contact=1
+[telemetry] t=29.6900 x=6.5864 y=-1.3491 z=0.7868 qw=0.9957 qx=0.0097 qy=-0.0058 qz=-0.0915 vx=0.3354 vy=-0.0409 vz=-0.0289 left_contact=0 right_contact=1
+[telemetry] t=29.7920 x=6.6231 y=-1.3496 z=0.7817 qw=0.9960 qx=-0.0096 qy=0.0033 qz=-0.0893 vx=0.3560 vy=0.0157 vz=-0.0478 left_contact=1 right_contact=1
+[telemetry] t=29.8940 x=6.6574 y=-1.3470 z=0.7850 qw=0.9956 qx=-0.0146 qy=0.0019 qz=-0.0922 vx=0.3336 vy=0.0027 vz=0.0477 left_contact=1 right_contact=0
+[telemetry] t=29.9960 x=6.6901 y=-1.3523 z=0.7883 qw=0.9955 qx=-0.0135 qy=-0.0054 qz=-0.0939 vx=0.3115 vy=-0.0952 vz=0.0156 left_contact=1 right_contact=0
+[telemetry] t=30.0980 x=6.7221 y=-1.3650 z=0.7837 qw=0.9957 qx=0.0046 qy=-0.0022 qz=-0.0921 vx=0.3159 vy=-0.1298 vz=-0.0903 left_contact=1 right_contact=1
+[telemetry] t=30.2000 x=6.7528 y=-1.3785 z=0.7865 qw=0.9961 qx=0.0081 qy=-0.0033 qz=-0.0883 vx=0.3026 vy=-0.1039 vz=0.0622 left_contact=0 right_contact=1
+[telemetry] t=30.3020 x=6.7869 y=-1.3844 z=0.7889 qw=0.9961 qx=0.0102 qy=-0.0088 qz=-0.0876 vx=0.3540 vy=-0.0178 vz=-0.0167 left_contact=0 right_contact=1
+[telemetry] t=30.4040 x=6.8240 y=-1.3851 z=0.7829 qw=0.9964 qx=-0.0042 qy=-0.0006 qz=-0.0852 vx=0.3541 vy=-0.0071 vz=-0.0292 left_contact=1 right_contact=1
+[telemetry] t=30.5060 x=6.8594 y=-1.3841 z=0.7867 qw=0.9961 qx=-0.0109 qy=-0.0018 qz=-0.0871 vx=0.3494 vy=-0.0305 vz=0.0406 left_contact=1 right_contact=0
+[telemetry] t=30.6080 x=6.8935 y=-1.3899 z=0.7878 qw=0.9962 qx=-0.0085 qy=-0.0030 qz=-0.0870 vx=0.3185 vy=-0.1010 vz=-0.0278 left_contact=1 right_contact=0
+[telemetry] t=30.7100 x=6.9276 y=-1.4016 z=0.7808 qw=0.9958 qx=0.0057 qy=0.0019 qz=-0.0918 vx=0.3477 vy=-0.1213 vz=-0.0076 left_contact=1 right_contact=1
+[telemetry] t=30.8120 x=6.9592 y=-1.4127 z=0.7861 qw=0.9966 qx=0.0130 qy=0.0023 qz=-0.0815 vx=0.3383 vy=-0.0656 vz=0.0352 left_contact=0 right_contact=1
+[telemetry] t=30.9140 x=6.9933 y=-1.4146 z=0.7870 qw=0.9963 qx=0.0083 qy=0.0008 qz=-0.0853 vx=0.3527 vy=0.0283 vz=-0.0179 left_contact=0 right_contact=1
+[telemetry] t=31.0160 x=7.0282 y=-1.4132 z=0.7829 qw=0.9964 qx=-0.0059 qy=0.0046 qz=-0.0843 vx=0.3316 vy=0.0140 vz=0.0143 left_contact=1 right_contact=1
+[telemetry] t=31.1180 x=7.0615 y=-1.4117 z=0.7874 qw=0.9962 qx=-0.0124 qy=-0.0013 qz=-0.0862 vx=0.3272 vy=-0.0311 vz=0.0308 left_contact=1 right_contact=0
+[telemetry] t=31.2200 x=7.0932 y=-1.4183 z=0.7878 qw=0.9963 qx=-0.0078 qy=-0.0027 qz=-0.0855 vx=0.3188 vy=-0.1134 vz=-0.0469 left_contact=1 right_contact=0
+[telemetry] t=31.3220 x=7.1244 y=-1.4276 z=0.7835 qw=0.9963 qx=0.0037 qy=-0.0016 qz=-0.0862 vx=0.2843 vy=-0.1129 vz=0.0523 left_contact=1 right_contact=1
+[telemetry] t=31.4240 x=7.1554 y=-1.4332 z=0.7881 qw=0.9966 qx=0.0072 qy=-0.0063 qz=-0.0820 vx=0.3254 vy=-0.0284 vz=0.0168 left_contact=0 right_contact=1
+[telemetry] t=31.5260 x=7.1897 y=-1.4314 z=0.7844 qw=0.9966 qx=-0.0055 qy=-0.0044 qz=-0.0818 vx=0.3490 vy=0.0252 vz=-0.0736 left_contact=1 right_contact=1
+[telemetry] t=31.6280 x=7.2238 y=-1.4290 z=0.7856 qw=0.9963 qx=-0.0142 qy=-0.0007 qz=-0.0850 vx=0.3319 vy=0.0181 vz=0.0572 left_contact=1 right_contact=1
+[telemetry] t=31.7300 x=7.2564 y=-1.4310 z=0.7879 qw=0.9964 qx=-0.0147 qy=-0.0046 qz=-0.0839 vx=0.3120 vy=-0.0695 vz=-0.0173 left_contact=1 right_contact=0
+[telemetry] t=31.8320 x=7.2884 y=-1.4407 z=0.7831 qw=0.9963 qx=0.0021 qy=-0.0000 qz=-0.0864 vx=0.3235 vy=-0.0892 vz=-0.0824 left_contact=1 right_contact=1
+[telemetry] t=31.9340 x=7.3200 y=-1.4511 z=0.7859 qw=0.9966 qx=0.0064 qy=-0.0017 qz=-0.0817 vx=0.3194 vy=-0.0739 vz=0.0655 left_contact=0 right_contact=1
+[telemetry] t=32.0340 x=7.3527 y=-1.4553 z=0.7879 qw=0.9966 qx=0.0067 qy=-0.0045 qz=-0.0821 vx=0.3334 vy=-0.0068 vz=-0.0285 left_contact=0 right_contact=1
+[telemetry] t=32.1340 x=7.3866 y=-1.4553 z=0.7825 qw=0.9966 qx=-0.0068 qy=0.0004 qz=-0.0815 vx=0.3327 vy=0.0043 vz=-0.0219 left_contact=1 right_contact=1
+[telemetry] t=32.2340 x=7.4190 y=-1.4556 z=0.7863 qw=0.9962 qx=-0.0122 qy=-0.0017 qz=-0.0861 vx=0.3184 vy=-0.0139 vz=0.0312 left_contact=1 right_contact=0
+[telemetry] t=32.3340 x=7.4502 y=-1.4635 z=0.7878 qw=0.9963 qx=-0.0099 qy=-0.0039 qz=-0.0850 vx=0.2828 vy=-0.1293 vz=-0.0145 left_contact=1 right_contact=0
+[telemetry] t=32.4340 x=7.4818 y=-1.4779 z=0.7822 qw=0.9963 qx=0.0065 qy=-0.0011 qz=-0.0854 vx=0.3273 vy=-0.1312 vz=-0.0210 left_contact=1 right_contact=1
+[telemetry] t=32.5340 x=7.5123 y=-1.4922 z=0.7866 qw=0.9964 qx=0.0116 qy=-0.0026 qz=-0.0836 vx=0.3148 vy=-0.0817 vz=0.0477 left_contact=0 right_contact=1
+[telemetry] t=32.6340 x=7.5455 y=-1.4974 z=0.7883 qw=0.9966 qx=0.0107 qy=-0.0074 qz=-0.0819 vx=0.3588 vy=-0.0241 vz=-0.0166 left_contact=0 right_contact=1
+[telemetry] t=32.7340 x=7.5819 y=-1.4986 z=0.7827 qw=0.9965 qx=-0.0042 qy=-0.0009 qz=-0.0836 vx=0.3563 vy=-0.0141 vz=-0.0278 left_contact=1 right_contact=1
+[telemetry] t=32.8340 x=7.6170 y=-1.4982 z=0.7863 qw=0.9964 qx=-0.0094 qy=-0.0023 qz=-0.0843 vx=0.3576 vy=-0.0334 vz=0.0441 left_contact=1 right_contact=0
+[telemetry] t=32.9340 x=7.6514 y=-1.5047 z=0.7876 qw=0.9965 qx=-0.0073 qy=-0.0038 qz=-0.0828 vx=0.3199 vy=-0.0830 vz=-0.0235 left_contact=1 right_contact=0
+[telemetry] t=33.0340 x=7.6846 y=-1.5158 z=0.7825 qw=0.9963 qx=0.0046 qy=-0.0017 qz=-0.0857 vx=0.3253 vy=-0.1224 vz=0.0255 left_contact=1 right_contact=1
+[telemetry] t=33.1340 x=7.7167 y=-1.5249 z=0.7875 qw=0.9964 qx=0.0082 qy=-0.0036 qz=-0.0841 vx=0.3302 vy=-0.0486 vz=0.0348 left_contact=0 right_contact=1
+[telemetry] t=33.2340 x=7.7519 y=-1.5254 z=0.7852 qw=0.9966 qx=-0.0001 qy=-0.0037 qz=-0.0818 vx=0.3589 vy=0.0044 vz=-0.0897 left_contact=0 right_contact=1
+[telemetry] t=33.3340 x=7.7872 y=-1.5259 z=0.7829 qw=0.9964 qx=-0.0107 qy=0.0028 qz=-0.0835 vx=0.3409 vy=0.0064 vz=0.0623 left_contact=1 right_contact=1
+[telemetry] t=33.4340 x=7.8203 y=-1.5285 z=0.7876 qw=0.9964 qx=-0.0150 qy=-0.0023 qz=-0.0829 vx=0.3191 vy=-0.0562 vz=0.0175 left_contact=1 right_contact=0
+[telemetry] t=33.5340 x=7.8513 y=-1.5389 z=0.7860 qw=0.9966 qx=-0.0046 qy=0.0004 qz=-0.0820 vx=0.2980 vy=-0.1275 vz=-0.0767 left_contact=1 right_contact=0
+[telemetry] t=33.6340 x=7.8821 y=-1.5518 z=0.7842 qw=0.9966 qx=0.0053 qy=0.0004 qz=-0.0816 vx=0.2861 vy=-0.1476 vz=0.0657 left_contact=1 right_contact=1
+[telemetry] t=33.7340 x=7.9131 y=-1.5601 z=0.7887 qw=0.9969 qx=0.0087 qy=-0.0054 qz=-0.0781 vx=0.3296 vy=-0.0333 vz=0.0122 left_contact=0 right_contact=1
+[telemetry] t=33.8340 x=7.9484 y=-1.5620 z=0.7845 qw=0.9970 qx=-0.0040 qy=-0.0045 qz=-0.0774 vx=0.3464 vy=-0.0060 vz=-0.0808 left_contact=1 right_contact=1
+[telemetry] t=33.9340 x=7.9826 y=-1.5638 z=0.7846 qw=0.9967 qx=-0.0093 qy=-0.0016 qz=-0.0806 vx=0.3352 vy=-0.0252 vz=0.0637 left_contact=1 right_contact=1
+[telemetry] t=34.0340 x=8.0155 y=-1.5704 z=0.7879 qw=0.9967 qx=-0.0079 qy=-0.0051 qz=-0.0806 vx=0.3027 vy=-0.1054 vz=-0.0061 left_contact=1 right_contact=0
+[telemetry] t=34.1340 x=8.0469 y=-1.5829 z=0.7815 qw=0.9966 qx=0.0074 qy=-0.0000 qz=-0.0824 vx=0.3421 vy=-0.0951 vz=-0.0337 left_contact=1 right_contact=1
+[telemetry] t=34.2340 x=8.0781 y=-1.5941 z=0.7868 qw=0.9970 qx=0.0106 qy=-0.0018 qz=-0.0767 vx=0.3251 vy=-0.0813 vz=0.0637 left_contact=0 right_contact=1
+[telemetry] t=34.3340 x=8.1110 y=-1.5969 z=0.7884 qw=0.9968 qx=0.0080 qy=-0.0055 qz=-0.0788 vx=0.3439 vy=0.0009 vz=-0.0208 left_contact=0 right_contact=1
+[telemetry] t=34.4340 x=8.1451 y=-1.5965 z=0.7827 qw=0.9968 qx=-0.0076 qy=-0.0010 qz=-0.0796 vx=0.3395 vy=0.0063 vz=-0.0166 left_contact=1 right_contact=1
+[telemetry] t=34.5340 x=8.1770 y=-1.5959 z=0.7864 qw=0.9969 qx=-0.0125 qy=-0.0028 qz=-0.0782 vx=0.3383 vy=-0.0298 vz=0.0396 left_contact=1 right_contact=0
+[telemetry] t=34.6340 x=8.2086 y=-1.6031 z=0.7876 qw=0.9960 qx=-0.0093 qy=-0.0043 qz=-0.0889 vx=0.3026 vy=-0.0898 vz=-0.0200 left_contact=1 right_contact=0
+[telemetry] t=34.7340 x=8.2385 y=-1.6143 z=0.7826 qw=0.9973 qx=0.0029 qy=0.0006 qz=-0.0734 vx=0.2978 vy=-0.1447 vz=0.0449 left_contact=1 right_contact=1
+[telemetry] t=34.8340 x=8.2689 y=-1.6243 z=0.7883 qw=0.9975 qx=0.0073 qy=-0.0032 qz=-0.0704 vx=0.3233 vy=-0.0317 vz=0.0268 left_contact=0 right_contact=1
+[telemetry] t=34.9340 x=8.3017 y=-1.6248 z=0.7854 qw=0.9975 qx=-0.0014 qy=-0.0034 qz=-0.0703 vx=0.3129 vy=0.0150 vz=-0.0973 left_contact=1 right_contact=1
+[telemetry] t=35.0340 x=8.3349 y=-1.6246 z=0.7842 qw=0.9974 qx=-0.0105 qy=0.0018 qz=-0.0716 vx=0.3217 vy=-0.0130 vz=0.0499 left_contact=1 right_contact=1
+[telemetry] t=35.1340 x=8.3667 y=-1.6289 z=0.7875 qw=0.9973 qx=-0.0117 qy=-0.0020 qz=-0.0723 vx=0.3219 vy=-0.0991 vz=0.0115 left_contact=1 right_contact=0
+[telemetry] t=35.2340 x=8.3980 y=-1.6403 z=0.7843 qw=0.9974 qx=0.0018 qy=0.0027 qz=-0.0717 vx=0.3164 vy=-0.1153 vz=-0.1136 left_contact=1 right_contact=1
+[telemetry] t=35.3340 x=8.4290 y=-1.6534 z=0.7844 qw=0.9974 qx=0.0089 qy=0.0010 qz=-0.0713 vx=0.3167 vy=-0.1186 vz=0.0748 left_contact=1 right_contact=1
+[telemetry] t=35.4340 x=8.4613 y=-1.6594 z=0.7883 qw=0.9975 qx=0.0111 qy=-0.0037 qz=-0.0698 vx=0.3316 vy=-0.0272 vz=0.0115 left_contact=0 right_contact=1
+[telemetry] t=35.5340 x=8.4956 y=-1.6606 z=0.7845 qw=0.9974 qx=-0.0040 qy=-0.0005 qz=-0.0719 vx=0.3389 vy=0.0056 vz=-0.0667 left_contact=1 right_contact=1
+[telemetry] t=35.6340 x=8.5275 y=-1.6588 z=0.7856 qw=0.9971 qx=-0.0125 qy=0.0023 qz=-0.0747 vx=0.3126 vy=0.0015 vz=0.0497 left_contact=1 right_contact=0
+[telemetry] t=35.7340 x=8.5596 y=-1.6632 z=0.7878 qw=0.9971 qx=-0.0102 qy=-0.0035 qz=-0.0751 vx=0.3065 vy=-0.0844 vz=0.0023 left_contact=1 right_contact=0
+[telemetry] t=35.8340 x=8.5905 y=-1.6744 z=0.7828 qw=0.9970 qx=0.0055 qy=-0.0011 qz=-0.0767 vx=0.3148 vy=-0.0982 vz=-0.0478 left_contact=1 right_contact=1
+[telemetry] t=35.9340 x=8.6209 y=-1.6850 z=0.7866 qw=0.9972 qx=0.0076 qy=-0.0031 qz=-0.0742 vx=0.3183 vy=-0.0711 vz=0.0549 left_contact=0 right_contact=1
+[telemetry] t=36.0340 x=8.6537 y=-1.6877 z=0.7888 qw=0.9973 qx=0.0081 qy=-0.0072 qz=-0.0730 vx=0.3442 vy=0.0154 vz=-0.0240 left_contact=0 right_contact=1
+[telemetry] t=36.1340 x=8.6871 y=-1.6865 z=0.7833 qw=0.9973 qx=-0.0054 qy=-0.0013 qz=-0.0727 vx=0.3264 vy=0.0092 vz=-0.0235 left_contact=1 right_contact=1
+[telemetry] t=36.2340 x=8.7191 y=-1.6858 z=0.7866 qw=0.9971 qx=-0.0126 qy=-0.0019 qz=-0.0749 vx=0.3216 vy=-0.0386 vz=0.0383 left_contact=1 right_contact=0
+[telemetry] t=36.3340 x=8.7498 y=-1.6934 z=0.7884 qw=0.9971 qx=-0.0101 qy=-0.0040 qz=-0.0754 vx=0.3098 vy=-0.1241 vz=-0.0126 left_contact=1 right_contact=0
+[telemetry] t=36.4340 x=8.7814 y=-1.7059 z=0.7816 qw=0.9970 qx=0.0074 qy=-0.0013 qz=-0.0774 vx=0.3206 vy=-0.1322 vz=-0.0196 left_contact=1 right_contact=1
+[telemetry] t=36.5340 x=8.8112 y=-1.7182 z=0.7866 qw=0.9973 qx=0.0126 qy=-0.0036 qz=-0.0727 vx=0.3140 vy=-0.0869 vz=0.0556 left_contact=0 right_contact=1
+[telemetry] t=36.6340 x=8.8425 y=-1.7229 z=0.7880 qw=0.9971 qx=0.0107 qy=-0.0042 qz=-0.0754 vx=0.3308 vy=-0.0139 vz=-0.0169 left_contact=0 right_contact=1
+[telemetry] t=36.7340 x=8.8761 y=-1.7228 z=0.7833 qw=0.9973 qx=-0.0042 qy=0.0007 qz=-0.0737 vx=0.3193 vy=0.0160 vz=-0.0416 left_contact=1 right_contact=1
+[telemetry] t=36.8340 x=8.9078 y=-1.7225 z=0.7858 qw=0.9965 qx=-0.0080 qy=-0.0021 qz=-0.0831 vx=0.2959 vy=-0.0920 vz=-0.0131 left_contact=1 right_contact=0
+[telemetry] t=36.9340 x=8.9407 y=-1.7314 z=0.7887 qw=0.9981 qx=-0.0071 qy=-0.0076 qz=-0.0614 vx=0.3371 vy=-0.1337 vz=-0.0141 left_contact=1 right_contact=0
+[telemetry] t=37.0340 x=8.9754 y=-1.7455 z=0.7828 qw=0.9978 qx=0.0062 qy=-0.0070 qz=-0.0659 vx=0.3646 vy=-0.1522 vz=-0.0130 left_contact=1 right_contact=1
+[telemetry] t=37.1340 x=9.0088 y=-1.7606 z=0.7875 qw=0.9978 qx=0.0156 qy=-0.0037 qz=-0.0643 vx=0.3599 vy=-0.0992 vz=0.0620 left_contact=0 right_contact=1
+[telemetry] t=37.2340 x=9.0457 y=-1.7680 z=0.7892 qw=0.9979 qx=0.0179 qy=-0.0023 qz=-0.0620 vx=0.3859 vy=-0.0242 vz=-0.0240 left_contact=0 right_contact=1
+[telemetry] t=37.3340 x=9.0862 y=-1.7703 z=0.7810 qw=0.9981 qx=0.0045 qy=0.0078 qz=-0.0617 vx=0.4149 vy=-0.0242 vz=-0.0842 left_contact=1 right_contact=1
+[telemetry] t=37.4340 x=9.1252 y=-1.7716 z=0.7849 qw=0.9978 qx=-0.0047 qy=0.0067 qz=-0.0651 vx=0.3965 vy=-0.0499 vz=0.0635 left_contact=1 right_contact=0
+[telemetry] t=37.5340 x=9.1625 y=-1.7778 z=0.7870 qw=0.9980 qx=-0.0051 qy=0.0007 qz=-0.0638 vx=0.3624 vy=-0.1033 vz=-0.0186 left_contact=1 right_contact=0
+[telemetry] t=37.6340 x=9.1992 y=-1.7893 z=0.7805 qw=0.9979 qx=0.0081 qy=0.0006 qz=-0.0646 vx=0.3610 vy=-0.1006 vz=-0.0136 left_contact=1 right_contact=1
+[telemetry] t=37.7340 x=9.2310 y=-1.7989 z=0.7861 qw=0.9980 qx=0.0127 qy=-0.0010 qz=-0.0612 vx=0.3248 vy=-0.0397 vz=0.0621 left_contact=0 right_contact=1
+[telemetry] t=37.8340 x=9.2643 y=-1.7994 z=0.7881 qw=0.9980 qx=0.0093 qy=-0.0041 qz=-0.0618 vx=0.3402 vy=0.0431 vz=-0.0058 left_contact=0 right_contact=1
+[telemetry] t=37.9340 x=9.2990 y=-1.7964 z=0.7824 qw=0.9981 qx=-0.0081 qy=-0.0010 qz=-0.0608 vx=0.3410 vy=0.0048 vz=-0.0322 left_contact=1 right_contact=1
+[telemetry] t=38.0340 x=9.3318 y=-1.7927 z=0.7862 qw=0.9978 qx=-0.0121 qy=-0.0027 qz=-0.0653 vx=0.3207 vy=0.0076 vz=0.0304 left_contact=1 right_contact=0
+[telemetry] t=38.1340 x=9.3639 y=-1.7967 z=0.7880 qw=0.9978 qx=-0.0104 qy=-0.0060 qz=-0.0651 vx=0.3095 vy=-0.0942 vz=-0.0097 left_contact=1 right_contact=0
+[telemetry] t=38.2340 x=9.3953 y=-1.8066 z=0.7825 qw=0.9979 qx=0.0047 qy=0.0006 qz=-0.0650 vx=0.3220 vy=-0.1079 vz=-0.0093 left_contact=1 right_contact=1
+[telemetry] t=38.3340 x=9.4264 y=-1.8174 z=0.7872 qw=0.9979 qx=0.0101 qy=-0.0010 qz=-0.0640 vx=0.3334 vy=-0.0542 vz=0.0485 left_contact=0 right_contact=1
+[telemetry] t=38.4340 x=9.4595 y=-1.8193 z=0.7880 qw=0.9980 qx=0.0077 qy=-0.0017 qz=-0.0629 vx=0.3386 vy=0.0065 vz=-0.0376 left_contact=0 right_contact=1
+[telemetry] t=38.5340 x=9.4934 y=-1.8178 z=0.7835 qw=0.9980 qx=-0.0067 qy=0.0043 qz=-0.0620 vx=0.3024 vy=0.0384 vz=0.0054 left_contact=1 right_contact=1
+[telemetry] t=38.6340 x=9.5263 y=-1.8166 z=0.7870 qw=0.9978 qx=-0.0125 qy=-0.0015 qz=-0.0644 vx=0.3430 vy=-0.0109 vz=0.0263 left_contact=1 right_contact=0
+[telemetry] t=38.7340 x=9.5590 y=-1.8221 z=0.7870 qw=0.9980 qx=-0.0075 qy=-0.0002 qz=-0.0625 vx=0.3170 vy=-0.1072 vz=-0.0595 left_contact=1 right_contact=0
+[telemetry] t=38.8340 x=9.5919 y=-1.8322 z=0.7816 qw=0.9978 qx=0.0045 qy=0.0034 qz=-0.0654 vx=0.3108 vy=-0.1228 vz=0.0380 left_contact=1 right_contact=1
+[telemetry] t=38.9340 x=9.6226 y=-1.8395 z=0.7883 qw=0.9980 qx=0.0117 qy=-0.0010 qz=-0.0624 vx=0.3199 vy=-0.0280 vz=0.0403 left_contact=0 right_contact=1
+[telemetry] t=39.0340 x=9.6550 y=-1.8391 z=0.7873 qw=0.9979 qx=0.0030 qy=-0.0052 qz=-0.0640 vx=0.3299 vy=0.0391 vz=-0.0633 left_contact=0 right_contact=1
+[telemetry] t=39.1340 x=9.6877 y=-1.8365 z=0.7836 qw=0.9979 qx=-0.0080 qy=-0.0018 qz=-0.0635 vx=0.3252 vy=0.0373 vz=0.0387 left_contact=1 right_contact=1
+[telemetry] t=39.2340 x=9.7198 y=-1.8356 z=0.7879 qw=0.9978 qx=-0.0133 qy=-0.0073 qz=-0.0650 vx=0.3286 vy=-0.0172 vz=0.0357 left_contact=1 right_contact=0
+[telemetry] t=39.3340 x=9.7497 y=-1.8428 z=0.7879 qw=0.9979 qx=-0.0075 qy=-0.0039 qz=-0.0639 vx=0.2925 vy=-0.1195 vz=-0.0580 left_contact=1 right_contact=0
+[telemetry] t=39.4340 x=9.7802 y=-1.8535 z=0.7828 qw=0.9978 qx=0.0052 qy=-0.0010 qz=-0.0655 vx=0.2937 vy=-0.1045 vz=0.0444 left_contact=1 right_contact=1
+[telemetry] t=39.5340 x=9.8115 y=-1.8617 z=0.7884 qw=0.9979 qx=0.0102 qy=-0.0047 qz=-0.0634 vx=0.3309 vy=-0.0413 vz=0.0108 left_contact=0 right_contact=1
+[telemetry] t=39.6340 x=9.8450 y=-1.8626 z=0.7855 qw=0.9981 qx=0.0006 qy=-0.0033 qz=-0.0623 vx=0.3512 vy=0.0133 vz=-0.0788 left_contact=1 right_contact=1
+[telemetry] t=39.7340 x=9.8789 y=-1.8614 z=0.7830 qw=0.9979 qx=-0.0086 qy=0.0008 qz=-0.0640 vx=0.3263 vy=0.0238 vz=0.0544 left_contact=1 right_contact=1
+[telemetry] t=39.8340 x=9.9109 y=-1.8639 z=0.7873 qw=0.9978 qx=-0.0099 qy=-0.0059 qz=-0.0657 vx=0.2985 vy=-0.0853 vz=0.0046 left_contact=1 right_contact=0
+[telemetry] t=39.9340 x=9.9419 y=-1.8729 z=0.7846 qw=0.9981 qx=0.0012 qy=-0.0034 qz=-0.0618 vx=0.2935 vy=-0.0855 vz=-0.1030 left_contact=1 right_contact=1
+[telemetry] t=40.0340 x=9.9717 y=-1.8844 z=0.7851 qw=0.9981 qx=0.0070 qy=-0.0040 qz=-0.0614 vx=0.2814 vy=-0.0822 vz=0.0546 left_contact=1 right_contact=1
+[telemetry] t=40.1340 x=10.0023 y=-1.8876 z=0.7878 qw=0.9979 qx=0.0059 qy=-0.0063 qz=-0.0644 vx=0.3151 vy=0.0331 vz=-0.0042 left_contact=0 right_contact=1
+[telemetry] t=40.2340 x=10.0357 y=-1.8829 z=0.7831 qw=0.9981 qx=-0.0092 qy=-0.0060 qz=-0.0599 vx=0.3314 vy=0.0322 vz=-0.0644 left_contact=1 right_contact=1
+[telemetry] t=40.3340 x=10.0684 y=-1.8809 z=0.7853 qw=0.9979 qx=-0.0166 qy=-0.0062 qz=-0.0617 vx=0.3257 vy=-0.0121 vz=0.0570 left_contact=1 right_contact=0
+[telemetry] t=40.4340 x=10.1000 y=-1.8849 z=0.7886 qw=0.9979 qx=-0.0151 qy=-0.0076 qz=-0.0624 vx=0.2981 vy=-0.0887 vz=0.0105 left_contact=1 right_contact=0
+[telemetry] t=40.5340 x=10.1303 y=-1.8961 z=0.7842 qw=0.9980 qx=0.0002 qy=-0.0017 qz=-0.0628 vx=0.3115 vy=-0.1233 vz=-0.0900 left_contact=1 right_contact=1
+[telemetry] t=40.6340 x=10.1610 y=-1.9079 z=0.7858 qw=0.9982 qx=0.0056 qy=-0.0027 qz=-0.0599 vx=0.3246 vy=-0.0910 vz=0.0624 left_contact=0 right_contact=1
+[telemetry] t=40.7340 x=10.1932 y=-1.9122 z=0.7882 qw=0.9983 qx=0.0076 qy=-0.0042 qz=-0.0571 vx=0.3028 vy=-0.0051 vz=-0.0157 left_contact=0 right_contact=1
+[telemetry] t=40.8340 x=10.2272 y=-1.9122 z=0.7833 qw=0.9982 qx=-0.0060 qy=0.0008 qz=-0.0597 vx=0.3222 vy=0.0219 vz=-0.0519 left_contact=1 right_contact=1
+[telemetry] t=40.9340 x=10.2587 y=-1.9123 z=0.7857 qw=0.9979 qx=-0.0105 qy=0.0013 qz=-0.0635 vx=0.3206 vy=-0.0221 vz=0.0402 left_contact=1 right_contact=0
+[telemetry] t=41.0340 x=10.2904 y=-1.9195 z=0.7881 qw=0.9979 qx=-0.0080 qy=-0.0026 qz=-0.0645 vx=0.3003 vy=-0.1190 vz=-0.0068 left_contact=1 right_contact=0
+[telemetry] t=41.1340 x=10.3217 y=-1.9312 z=0.7819 qw=0.9978 qx=0.0091 qy=-0.0009 qz=-0.0656 vx=0.3269 vy=-0.1078 vz=-0.0240 left_contact=1 right_contact=1
+[telemetry] t=41.2340 x=10.3518 y=-1.9438 z=0.7869 qw=0.9978 qx=0.0137 qy=-0.0033 qz=-0.0645 vx=0.3200 vy=-0.0813 vz=0.0547 left_contact=0 right_contact=1
+[telemetry] t=41.3340 x=10.3834 y=-1.9471 z=0.7884 qw=0.9978 qx=0.0115 qy=-0.0054 qz=-0.0656 vx=0.3344 vy=-0.0019 vz=-0.0154 left_contact=0 right_contact=1
+[telemetry] t=41.4340 x=10.4168 y=-1.9459 z=0.7828 qw=0.9980 qx=-0.0047 qy=0.0011 qz=-0.0634 vx=0.3248 vy=0.0137 vz=-0.0433 left_contact=1 right_contact=1
+[telemetry] t=41.5340 x=10.4489 y=-1.9438 z=0.7861 qw=0.9976 qx=-0.0112 qy=-0.0011 qz=-0.0679 vx=0.3156 vy=0.0090 vz=0.0408 left_contact=1 right_contact=0
+[telemetry] t=41.6340 x=10.4803 y=-1.9484 z=0.7880 qw=0.9977 qx=-0.0097 qy=-0.0057 qz=-0.0673 vx=0.2943 vy=-0.0767 vz=-0.0058 left_contact=1 right_contact=0
+[telemetry] t=41.7340 x=10.5106 y=-1.9584 z=0.7823 qw=0.9976 qx=0.0058 qy=-0.0029 qz=-0.0689 vx=0.3157 vy=-0.0811 vz=-0.0051 left_contact=1 right_contact=1
+[telemetry] t=41.8340 x=10.5400 y=-1.9681 z=0.7866 qw=0.9979 qx=0.0077 qy=-0.0049 qz=-0.0634 vx=0.3201 vy=-0.0520 vz=0.0551 left_contact=0 right_contact=1
+[telemetry] t=41.9340 x=10.5725 y=-1.9690 z=0.7881 qw=0.9980 qx=0.0050 qy=-0.0067 qz=-0.0631 vx=0.3370 vy=0.0201 vz=-0.0363 left_contact=0 right_contact=1
+[telemetry] t=42.0340 x=10.6056 y=-1.9678 z=0.7840 qw=0.9981 qx=-0.0076 qy=-0.0025 qz=-0.0614 vx=0.3128 vy=0.0389 vz=0.0206 left_contact=1 right_contact=1
+[telemetry] t=42.1340 x=10.6380 y=-1.9682 z=0.7878 qw=0.9978 qx=-0.0124 qy=-0.0059 qz=-0.0648 vx=0.3394 vy=-0.0834 vz=0.0197 left_contact=1 right_contact=0
+[telemetry] t=42.2340 x=10.6695 y=-1.9751 z=0.7859 qw=0.9983 qx=-0.0043 qy=-0.0024 qz=-0.0588 vx=0.2945 vy=-0.1154 vz=-0.0900 left_contact=1 right_contact=0
+[telemetry] t=42.3340 x=10.7007 y=-1.9840 z=0.7842 qw=0.9981 qx=0.0048 qy=-0.0016 qz=-0.0613 vx=0.3264 vy=-0.0993 vz=0.0817 left_contact=1 right_contact=1
+[telemetry] t=42.4340 x=10.7323 y=-1.9854 z=0.7876 qw=0.9981 qx=0.0050 qy=-0.0038 qz=-0.0613 vx=0.3300 vy=0.0575 vz=-0.0096 left_contact=0 right_contact=1
+[telemetry] t=42.5340 x=10.7662 y=-1.9797 z=0.7832 qw=0.9981 qx=-0.0074 qy=-0.0048 qz=-0.0606 vx=0.3445 vy=0.0749 vz=-0.0686 left_contact=1 right_contact=1
+[telemetry] t=42.6340 x=10.7985 y=-1.9747 z=0.7849 qw=0.9979 qx=-0.0158 qy=-0.0015 qz=-0.0634 vx=0.3235 vy=0.0064 vz=0.0587 left_contact=1 right_contact=1
+[telemetry] t=42.7340 x=10.8291 y=-1.9763 z=0.7880 qw=0.9978 qx=-0.0156 qy=-0.0047 qz=-0.0643 vx=0.2914 vy=-0.0895 vz=0.0023 left_contact=1 right_contact=0
+[telemetry] t=42.8340 x=10.8586 y=-1.9856 z=0.7843 qw=0.9979 qx=-0.0003 qy=0.0007 qz=-0.0649 vx=0.2980 vy=-0.1183 vz=-0.0972 left_contact=1 right_contact=1
+[telemetry] t=42.9340 x=10.8890 y=-1.9966 z=0.7850 qw=0.9980 qx=0.0054 qy=-0.0016 qz=-0.0631 vx=0.3035 vy=-0.1022 vz=0.0558 left_contact=1 right_contact=1
+[telemetry] t=43.0340 x=10.9208 y=-2.0012 z=0.7882 qw=0.9981 qx=0.0072 qy=-0.0075 qz=-0.0615 vx=0.3317 vy=-0.0329 vz=-0.0114 left_contact=0 right_contact=1
+[telemetry] t=43.1340 x=10.9542 y=-2.0004 z=0.7841 qw=0.9982 qx=-0.0075 qy=-0.0022 qz=-0.0592 vx=0.3289 vy=-0.0175 vz=-0.0310 left_contact=1 right_contact=1
+[telemetry] t=43.2340 x=10.9858 y=-1.9992 z=0.7865 qw=0.9980 qx=-0.0126 qy=-0.0023 qz=-0.0619 vx=0.3151 vy=-0.0080 vz=0.0353 left_contact=1 right_contact=0
+[telemetry] t=43.3340 x=11.0177 y=-2.0050 z=0.7880 qw=0.9980 qx=-0.0096 qy=-0.0042 qz=-0.0623 vx=0.3111 vy=-0.1056 vz=-0.0232 left_contact=1 right_contact=0
+[telemetry] t=43.4340 x=11.0496 y=-2.0144 z=0.7819 qw=0.9978 qx=0.0041 qy=0.0006 qz=-0.0656 vx=0.3303 vy=-0.1202 vz=0.0124 left_contact=1 right_contact=1
+[telemetry] t=43.5340 x=11.0801 y=-2.0225 z=0.7874 qw=0.9983 qx=0.0098 qy=-0.0028 qz=-0.0572 vx=0.3373 vy=-0.0300 vz=0.0508 left_contact=0 right_contact=1
+[telemetry] t=43.6340 x=11.1136 y=-2.0224 z=0.7877 qw=0.9982 qx=0.0061 qy=-0.0028 qz=-0.0589 vx=0.3326 vy=0.0600 vz=-0.0570 left_contact=0 right_contact=1
+[telemetry] t=43.7340 x=11.1472 y=-2.0194 z=0.7835 qw=0.9982 qx=-0.0070 qy=0.0011 qz=-0.0596 vx=0.3320 vy=0.0455 vz=0.0318 left_contact=1 right_contact=1
+[telemetry] t=43.8340 x=11.1799 y=-2.0191 z=0.7878 qw=0.9981 qx=-0.0114 qy=-0.0031 qz=-0.0610 vx=0.3335 vy=-0.0556 vz=0.0360 left_contact=1 right_contact=0
+[telemetry] t=43.9340 x=11.2116 y=-2.0269 z=0.7869 qw=0.9981 qx=-0.0054 qy=-0.0006 qz=-0.0617 vx=0.3227 vy=-0.1131 vz=-0.0695 left_contact=1 right_contact=0
+[telemetry] t=44.0340 x=11.2435 y=-2.0377 z=0.7830 qw=0.9981 qx=0.0065 qy=0.0030 qz=-0.0616 vx=0.2906 vy=-0.1151 vz=0.0633 left_contact=1 right_contact=1
+[telemetry] t=44.1340 x=11.2751 y=-2.0458 z=0.7892 qw=0.9980 qx=0.0116 qy=-0.0012 qz=-0.0623 vx=0.3246 vy=-0.0184 vz=0.0206 left_contact=0 right_contact=1
+[telemetry] t=44.2340 x=11.3086 y=-2.0474 z=0.7860 qw=0.9981 qx=0.0012 qy=-0.0027 qz=-0.0617 vx=0.3350 vy=0.0141 vz=-0.0783 left_contact=1 right_contact=1
+[telemetry] t=44.3340 x=11.3413 y=-2.0467 z=0.7844 qw=0.9979 qx=-0.0076 qy=0.0017 qz=-0.0640 vx=0.3189 vy=0.0167 vz=0.0478 left_contact=1 right_contact=1
+[telemetry] t=44.4340 x=11.3734 y=-2.0509 z=0.7881 qw=0.9978 qx=-0.0070 qy=-0.0015 qz=-0.0652 vx=0.2978 vy=-0.0695 vz=0.0207 left_contact=1 right_contact=0
+[telemetry] t=44.5340 x=11.4039 y=-2.0623 z=0.7834 qw=0.9979 qx=0.0069 qy=0.0039 qz=-0.0638 vx=0.3133 vy=-0.1155 vz=-0.1151 left_contact=1 right_contact=1
+[telemetry] t=44.6340 x=11.4345 y=-2.0733 z=0.7860 qw=0.9981 qx=0.0095 qy=0.0019 qz=-0.0611 vx=0.3109 vy=-0.0820 vz=0.0665 left_contact=0 right_contact=1

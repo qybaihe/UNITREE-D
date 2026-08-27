@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,1 L9,5 L0,9" fill="none" stroke="#495057" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1040" height="560" fill="#ffffff"/>
+<text x="24" y="30" text-anchor="start" font-size="16" fill="#1e1e1e" font-weight="600">从沙盘到真机：三条并行的验证轨道，每一步都有可验收的完成标志</text>
+<rect x="24" y="54" width="992" height="128" rx="12" fill="#e5dbff" fill-opacity="0.35" stroke="#6741d9" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="36" y="74" font-size="13" fill="#6741d9" font-weight="600">轨道一 · 业务规格（已完成）</text>
+<rect x="44" y="82" width="220" height="76" rx="10" fill="#e5dbff" stroke="#6741d9" stroke-width="2"/>
+<text x="154.0" y="110.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">sandbox3d 3D 沙盘</text>
+<text x="154.0" y="132.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">场地 / 分流 / 状态机 / 话术</text>
+<path d="M264,120 L286,120" fill="none" stroke="#6741d9" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="286" y="82" width="220" height="76" rx="10" fill="#e5dbff" stroke="#6741d9" stroke-width="2"/>
+<text x="396.0" y="110.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">宣传片分镜</text>
+<text x="396.0" y="132.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">10 镜机位 + 拍摄脚本</text>
+<path d="M506,120 L528,120" fill="none" stroke="#6741d9" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="528" y="82" width="220" height="76" rx="10" fill="#e5dbff" stroke="#6741d9" stroke-width="2"/>
+<text x="638.0" y="110.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">venue.yaml</text>
+<text x="638.0" y="132.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">16 桌 58 座 + 7 包间 54 座</text>
+<path d="M748,120 L770,120" fill="none" stroke="#6741d9" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="770" y="82" width="220" height="76" rx="10" fill="#e5dbff" stroke="#6741d9" stroke-width="2"/>
+<text x="880.0" y="110.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">数字孪生大屏</text>
+<text x="880.0" y="132.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">WebSocket 接真机状态</text>
+<rect x="24" y="202" width="992" height="128" rx="12" fill="#d3f9d8" fill-opacity="0.35" stroke="#2f9e44" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="36" y="222" font-size="13" fill="#2f9e44" font-weight="600">轨道二 · 仿真验证（已跑通，本次实测）</text>
+<rect x="44" y="230" width="220" height="76" rx="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+<text x="154.0" y="258.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">MuJoCo + G1 29DoF</text>
+<text x="154.0" y="280.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">与真机同一 DDS 接口</text>
+<path d="M264,268 L286,268" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="286" y="230" width="220" height="76" rx="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+<text x="396.0" y="258.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">虚拟吊带保护</text>
+<text x="396.0" y="280.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">t=6→10 s 释放</text>
+<path d="M506,268 L528,268" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="528" y="230" width="220" height="76" rx="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+<text x="638.0" y="258.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">四个演示实测</text>
+<text x="638.0" y="280.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">行走/高速/台阶/舞蹈</text>
+<path d="M748,268 L770,268" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="770" y="230" width="220" height="76" rx="10" fill="#d3f9d8" stroke="#2f9e44" stroke-width="2"/>
+<text x="880.0" y="258.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">遥测回归</text>
+<text x="880.0" y="280.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">直立率 · 步态 · 轨迹</text>
+<rect x="24" y="350" width="992" height="128" rx="12" fill="#ffec99" fill-opacity="0.35" stroke="#e8590c" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="36" y="370" font-size="13" fill="#e8590c" font-weight="600">轨道三 · 真机落地（P0 起）</text>
+<rect x="44" y="378" width="220" height="76" rx="10" fill="#ffec99" stroke="#e8590c" stroke-width="2"/>
+<text x="154.0" y="406.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">P0 通电体检</text>
+<text x="154.0" y="428.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">probe_g1.py 实测配置</text>
+<path d="M264,416 L286,416" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="286" y="378" width="220" height="76" rx="10" fill="#ffec99" stroke="#e8590c" stroke-width="2"/>
+<text x="396.0" y="406.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">P1 仿真闭环</text>
+<text x="396.0" y="428.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">同一脚本 --sim/--real</text>
+<path d="M506,416 L528,416" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="528" y="378" width="220" height="76" rx="10" fill="#ffec99" stroke="#e8590c" stroke-width="2"/>
+<text x="638.0" y="406.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">P2–P5 能力上机</text>
+<text x="638.0" y="428.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">编排/语音/感知/导航/表演</text>
+<path d="M748,416 L770,416" fill="none" stroke="#e8590c" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="770" y="378" width="220" height="76" rx="10" fill="#ffec99" stroke="#e8590c" stroke-width="2"/>
+<text x="880.0" y="406.5" text-anchor="middle" font-size="14" fill="#1e1e1e" font-weight="600">P6 一楼 MVP</text>
+<text x="880.0" y="428.2" text-anchor="middle" font-size="12" fill="#5b6672" font-weight="400">连续 4 小时无干预</text>
+<path d="M154,158 L154,230" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="164.0" y="174.0" width="38.4" height="17" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text x="168.0" y="187.0" text-anchor="start" font-size="12" fill="#495057">规格下沉</text>
+<path d="M154,306 L154,378" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="164.0" y="322.0" width="38.4" height="17" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text x="168.0" y="335.0" text-anchor="start" font-size="12" fill="#495057">代码复用</text>
+<path d="M880,378 L880,306" fill="none" stroke="#495057" stroke-width="2" stroke-dasharray='6 5' marker-end="url(#ah)"/>
+<rect x="890.0" y="322.0" width="53.599999999999994" height="17" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text x="894.0" y="335.0" text-anchor="start" font-size="12" fill="#495057">真机数据回灌</text>
+<text x="24" y="520" text-anchor="start" font-size="13.5" fill="#5b6672" font-weight="400">沙盘既是需求文档，也是长期回归测试台：改分流规则、加包间、调话术，先在沙盘里跑一遍，成本近零。</text>
+</svg>

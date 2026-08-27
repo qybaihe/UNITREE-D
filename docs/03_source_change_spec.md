@@ -22,6 +22,7 @@ M simulate/config.yaml
 M simulate/src/param.h
 M simulate/src/main.cc
 A unitree_robots/g1/scene_29dof_stairs.xml
+A unitree_robots/g1/scene_29dof_downstairs.xml
 ```
 
 ### A1. `simulate/config.yaml`
@@ -230,6 +231,70 @@ elastic_band.length_ = param::config.band_length;
 ```
 
 MuJoCo box 的 `size` 是 half-size，因此前三个 box 的实际踏面深度是 45 cm，高度分别形成 3.5/7/10.5 cm；最后 landing 顶面为 14 cm，总共四次 3.5 cm 上升。
+
+### A5. 新增 `unitree_robots/g1/scene_29dof_downstairs.xml`
+
+下楼场景不能简单抬高官方 G1 初始根节点。保持机器人初始脚底标高为 `z=0`，用顶面为 0 的上层平台承托机器人，把无限下层地面放在 `z=-0.14`，中间插入三个箱体踏面，即可在完全不改 `g1_29dof.xml` 的情况下形成四次 3.5 cm 下降。
+
+第一级入口放在 `x=1.50 m`，让 `0.35 m/s` 的普通行走策略在吊带 10.2 秒完全释放之后才到达台阶。文件内容固定如下：
+
+```xml
+<mujoco model="g1_29dof conservative downstairs scene">
+  <include file="g1_29dof.xml"/>
+
+  <statistic center="2.0 0 0.55" extent="4.2"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="-125" elevation="-18"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0"
+      width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge"
+      rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8"
+      width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true"
+      texrepeat="5 5" reflectance="0.2"/>
+    <material name="upper_landing" rgba="0.10 0.38 0.62 1"/>
+    <material name="stair_a" rgba="0.18 0.55 0.78 1"/>
+    <material name="stair_b" rgba="0.10 0.38 0.62 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="2 0 3" dir="0 0 -1" directional="true"/>
+
+    <!-- Keep stock G1 at z=0; put the lower floor 14 cm below it. -->
+    <geom name="lower_floor" type="plane" pos="0 0 -0.14" size="0 0 0.05"
+      material="groundplane"/>
+
+    <geom name="upper_platform" type="box" pos="-0.75 0 -0.0700" size="2.25 2.5 0.0700"
+      material="upper_landing" friction="0.9 0.005 0.0001"/>
+
+    <!-- Four 3.5 cm drops, 45 cm treads, 5 m wide; total descent 14 cm. -->
+    <geom name="down_stair_1" type="box" pos="1.725 0 -0.0875" size="0.225 2.5 0.0525"
+      material="stair_a" friction="0.9 0.005 0.0001"/>
+    <geom name="down_stair_2" type="box" pos="2.175 0 -0.1050" size="0.225 2.5 0.0350"
+      material="stair_b" friction="0.9 0.005 0.0001"/>
+    <geom name="down_stair_3" type="box" pos="2.625 0 -0.1225" size="0.225 2.5 0.0175"
+      material="stair_a" friction="0.9 0.005 0.0001"/>
+  </worldbody>
+</mujoco>
+```
+
+几何边界和顶面标高：
+
+| 区间起点 | 区间终点 | 顶面 z |
+|---:|---:|---:|
+| 上层平台左侧 | `1.50` | `0.000` |
+| `1.50` | `1.95` | `-0.035` |
+| `1.95` | `2.40` | `-0.070` |
+| `2.40` | `2.85` | `-0.105` |
+| `2.85` | 下层无限地面 | `-0.140` |
+
+这仍是“官方通用行走策略 + 本地下楼场景”，不是官方下楼专用策略。
 
 ## B. 两个控制器仓库的共同改造
 
@@ -578,6 +643,7 @@ unitree_mujoco:
  M simulate/src/main.cc
  M simulate/src/param.h
 ?? unitree_robots/g1/scene_29dof_stairs.xml
+?? unitree_robots/g1/scene_29dof_downstairs.xml
 
 unitree_rl_lab:
  M deploy/include/FSM/CtrlFSM.h
@@ -628,4 +694,3 @@ CLI 负向测试必须失败：
 ```text
 --simulation-only --network lo --domain-id 1
 ```
-
