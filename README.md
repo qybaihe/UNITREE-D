@@ -12,9 +12,13 @@
 
 机器人必须使用 `g1_29dof.xml`：双腿 12 + 腰 3 + 双臂 14 = 29 个机身执行关节，不包含灵巧手或任何手指自由度。
 
-## 已确定的 Mac 技术路线
+## 已确定的技术路线
 
-不要尝试直接在 Darwin/macOS 上链接整套控制器。MuJoCo 自身有 macOS 通用版，但固定版本的 `unitree_sdk2` 只随仓库提供 Linux ELF 格式的 SDK/DDS 库，控制器也依赖 Linux ONNX Runtime。主路线固定为：
+不要尝试直接在 Darwin/macOS 上链接整套控制器。MuJoCo 自身有 macOS 通用版，但固定版本的 `unitree_sdk2` 只随仓库提供 Linux ELF 格式的 SDK/DDS 库，控制器也依赖 Linux ONNX Runtime。
+
+目标 Mac 已有 Linux，因此首选路线改为：**直接在现有 Linux 中运行**。如果是 Ubuntu 22.04、CPU 架构为 `aarch64` 或 `x86_64`，并且有图形桌面，则不需要 Docker、Xvfb 或 noVNC，直接按 `01` 的“现有 Linux 快速路径”准备依赖，再按 `02`–`04` 实施。
+
+只有现有 Linux 不是 Ubuntu 22.04、缺少可用桌面，或不方便安装系统依赖时，才使用 Docker 备选：
 
 1. Mac 安装 Docker Desktop。
 2. 使用与 Mac CPU 同架构的 Ubuntu 22.04 容器：Apple Silicon 用 `linux/arm64`，Intel 用 `linux/amd64`。
@@ -22,7 +26,7 @@
 4. MuJoCo 使用 Mesa 软件 OpenGL；Xvfb 提供虚拟显示，noVNC 把画面仅映射到 Mac 的 `127.0.0.1:6080`。
 5. 不接真实机器人网卡，不启用 host networking，不安装 CUDA/Isaac Lab/ROS。
 
-这条路线同时覆盖 M 系列和 Intel Mac，也避免在 Apple Silicon 上模拟 x86 容器。
+两条路线都必须保持 Linux 架构与 CPU 一致：Apple Silicon Linux 用 `aarch64/arm64`，Intel Linux 用 `x86_64/amd64`，不要在 Apple Silicon 上模拟 x86。
 
 ## 阅读顺序
 
@@ -45,4 +49,3 @@
 - 自动状态切换只能在显式 `--simulation-only --network lo --domain-id 1` 时启用。
 - 不读取、不复制、不提交任何 `local_unix.txt`、`*_unix.txt` 或 `.env` 文件。
 - 本仓库当前不负责推送远端；由用户审阅后自行提交和推送。
-

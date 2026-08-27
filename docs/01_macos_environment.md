@@ -1,6 +1,63 @@
-# 01｜macOS 容器架构和从零环境准备
+# 01｜现有 Linux 快速路径与 macOS 容器备选
 
-## 1. 最终架构
+## 0. 目标 Mac 已有 Linux：先走这条快速路径
+
+在现有 Linux Terminal 中执行：
+
+```bash
+uname -s
+uname -m
+cat /etc/os-release
+printf 'DISPLAY=%s\n' "${DISPLAY:-}"
+```
+
+满足下面四条即可跳过本章后面的 Docker/noVNC 内容，直接使用现有 Linux：
+
+- `uname -s` 输出 `Linux`；
+- 系统为 Ubuntu 22.04；
+- `uname -m` 为 `aarch64`（Apple Silicon）或 `x86_64`（Intel）；
+- 有图形桌面，`DISPLAY` 非空，能打开普通 GUI 程序。
+
+建立后续文档固定使用的目录：
+
+```bash
+sudo mkdir -p /workspace /logs /opt/unitree_robotics
+sudo chown -R "$USER":"$(id -gn)" /workspace /logs
+```
+
+安装依赖：
+
+```bash
+sudo apt-get update
+sudo apt-get install -y \
+  ca-certificates curl git file procps iproute2 \
+  build-essential cmake ninja-build pkg-config \
+  libyaml-cpp-dev libspdlog-dev libboost-all-dev \
+  libglfw3-dev libeigen3-dev libfmt-dev zlib1g-dev \
+  libgl1-mesa-dev libgl1-mesa-dri libglx-mesa0 mesa-utils
+```
+
+验证 OpenGL：
+
+```bash
+glxinfo -B
+```
+
+然后直接进入 [02｜官方仓库下载、依赖与编译顺序](02_build_from_source.md)。在现有 Linux 中：
+
+- 所有 `docker exec ...` 包装都省略，直接运行代码块里的 Linux 命令；
+- SDK 安装步骤把 `docker exec -u root ... cmake --install ...` 换成：
+
+  ```bash
+  sudo cmake --install /workspace/unitree_sdk2/build
+  ```
+
+- MuJoCo 直接在当前 Linux 桌面显示，不启动 Xvfb/noVNC；
+- 运行时仍必须使用 DDS `lo`、domain `1`，不能因为是 Linux 就改成物理网卡。
+
+如果现有系统不是 Ubuntu 22.04，不要为了赶时间原生修 glibc/ABI；使用本章后面的 Ubuntu 22.04 容器备选。
+
+## 1. Docker 备选架构
 
 目标不是在 macOS 进程中直接运行 Unitree 控制链，而是在 Mac 上建立一个与 CPU 同架构的 Ubuntu 22.04 容器：
 
@@ -252,4 +309,3 @@ docker rm -f g1-mujoco-dev
 如果目标机器因组织政策不能安装 Docker Desktop，可以建立**同 CPU 架构**的 Ubuntu 22.04 虚拟机：Apple Silicon 选 ARM64，Intel 选 x86_64。虚拟机有桌面时可跳过 Xvfb/noVNC，其余仓库、提交、依赖、源码修改和命令完全沿用后续文档。
 
 这是备选，不要同时维护容器和虚拟机两套结果；首次实现仍以本章 Docker 路线为准。
-

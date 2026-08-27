@@ -105,7 +105,7 @@ unitree_rl_lab/deploy/thirdparty/onnxruntime-linux-aarch64-1.22.0
 - SDK 根 CMake 按 `CMAKE_SYSTEM_PROCESSOR` 导入这些静态/动态 Linux 库。
 - 两个部署控制器链接 `libonnxruntime.so.1.22.0` 和 Linux 的 `rt`/`pthread`。
 
-Darwin 需要 Mach-O `.dylib`/`.a`，不能链接这些 ELF 文件。单独把 MuJoCo 换成 macOS `.dmg` 无法解决 SDK/DDS/ONNX Runtime 整条链。因此目标 AI不得把时间花在 Homebrew 原生移植上；使用同架构 Linux 容器。
+Darwin 需要 Mach-O `.dylib`/`.a`，不能链接这些 ELF 文件。单独把 MuJoCo 换成 macOS `.dmg` 无法解决 SDK/DDS/ONNX Runtime 整条链。因此目标 AI 不得把时间花在 Homebrew 原生移植上；优先使用 Mac 已有的同架构 Ubuntu 22.04 Linux，必要时才使用同架构 Linux 容器。
 
 ## 7. 已实测行为基线
 
@@ -145,4 +145,3 @@ sha256sum \
 ```
 
 若任一 hash 不一致，先停止构建，确认 checkout、下载完整性和工作树是否误改，不要用新的 checkpoint 悄悄替代。
-

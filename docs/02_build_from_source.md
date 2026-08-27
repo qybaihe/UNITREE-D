@@ -1,8 +1,12 @@
 # 02｜官方仓库下载、依赖与编译顺序
 
-本章所有 Linux 命令都在 `g1-mujoco-dev` 容器内执行；Mac Terminal 命令会单独标注。不要把命令合并成未经检查的一键安装脚本。每完成一节就核对输出，再进入下一节。
+若目标 Mac 上现有的是 Ubuntu 22.04 Linux，请直接在该 Linux Terminal 执行本章命令，工作路径仍使用 `/workspace`，并忽略所有 `docker exec` 包装。若使用 Docker 备选，本章 Linux 命令在 `g1-mujoco-dev` 容器内执行。不要把命令合并成未经检查的一键安装脚本；每完成一节就核对输出。
 
-## 1. 进入非 root 开发 shell
+## 1. 进入开发 shell
+
+现有 Linux 用户直接执行 `cd /workspace`，然后从第 2 节开始。
+
+Docker 备选才执行下面命令：
 
 在 Mac Terminal 执行：
 
@@ -207,7 +211,15 @@ cmake \
 cmake --build /workspace/unitree_sdk2/build --parallel "$(nproc)"
 ```
 
-安装到 `/opt` 需要 root。退出当前容器 shell，在 Mac Terminal 执行：
+安装到 `/opt` 需要 root。
+
+现有 Ubuntu Linux 直接执行：
+
+```bash
+sudo cmake --install /workspace/unitree_sdk2/build
+```
+
+Docker 备选才退出当前容器 shell，并在 Mac Terminal 执行：
 
 ```bash
 docker exec -u root \
@@ -227,7 +239,7 @@ docker exec g1-mujoco-dev \
 
 `libddsc.so` 必须与容器架构一致，且是 Linux ELF。
 
-重新进入开发 shell：
+Docker 备选重新进入开发 shell；现有 Linux 不需要这一步：
 
 ```bash
 docker exec -it -u unitree \
@@ -345,4 +357,3 @@ ldd /workspace/unitree_rl_mjlab/deploy/robots/g1/build/g1_ctrl
 - 真实机器人网卡配置 `192.168.123.*`。
 
 安装这些内容只会扩大失败面，不会帮助本次 C++ sim2sim 复现。
-
