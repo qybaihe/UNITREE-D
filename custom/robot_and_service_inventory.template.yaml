@@ -1,0 +1,144 @@
+schema_version: 1
+status: incomplete
+inventory_date: null
+inventory_operator: null
+
+robot:
+  manufacturer: Unitree
+  product: G1-EDU
+  body_dof: 29
+  confirmed_by_user: true
+  serial_number: null
+  production_date: null
+  mode_machine: null
+  waist_dof: 3
+  arm_dof_each: 7
+  hand_type: null
+  wrist_motor_variant: null
+  hip_reduction_variant: null
+
+firmware:
+  system_version: null
+  motion_control_version: null
+  app_version: null
+  sdk2_commit_for_real_robot: null
+  sdk2_python_commit_for_bridge: null
+
+computers:
+  motion_control_pc:
+    ip: 192.168.123.161
+    developer_access_allowed: false
+  pc2:
+    present: true
+    model: Jetson Orin NX
+    actual_ip: null
+    official_default_ip: 192.168.123.164
+    os_version: null
+    kernel: null
+    architecture: aarch64
+    python_version: null
+    available_storage_gb: null
+    wired_interface: null
+    wifi_interface: null
+
+sensors:
+  lidar:
+    model: null  # Mid360 或 2026-04 后可能使用的 Mid360S，以实物和服务状态为准。
+    ip: 192.168.123.120
+    mount_secure: null
+    raw_cloud_normal: null
+    raw_imu_normal: null
+  depth_camera:
+    model: Intel RealSense D435i
+    device_present: null
+    color_stream_ok: null
+    depth_stream_ok: null
+    camera_to_body_extrinsic_source: null
+    camera_to_body_extrinsic_verified: null
+  body_imu:
+    data_ok: null
+
+services:
+  ai_sport:
+    installed_version: null
+    running: null
+  basic_service:
+    installed_version: null
+    running: null
+  g1_arm_example:
+    installed_version: null
+    running: null
+  state_estimator:
+    installed_version: null
+    minimum_required_for_odom: 1.0.0.1
+    requirement_met: null
+  lidar_driver:
+    installed_version: null
+    minimum_required: 1.0.0.5
+    running: null
+    requirement_met: null
+  unitree_slam:
+    installed_version: null
+    running: null
+    optional_for_v1: true
+
+dds:
+  domain_id_real_robot: null
+  bridge_network_interface: null
+  probes:
+    rt_lf_odommodestate:
+      received: null
+      message_type: unitree_go::msg::dds_::SportModeState_
+      measured_rate_hz: null
+    rt_odommodestate:
+      received: null
+      message_type: unitree_go::msg::dds_::SportModeState_
+      measured_rate_hz: null
+    rt_lf_lowstate:
+      received: null
+      message_type: unitree_hg::msg::dds_::LowState_
+      measured_rate_hz: null
+    rt_sportmodestate:
+      received: null
+      message_type: unitree_hg::msg::dds_::SportModeState_
+      measured_rate_hz: null
+    rt_unitree_slam_relocation_odom:
+      received: null
+      message_type: nav_msgs::msg::dds_::Odometry_
+      measured_rate_hz: null
+    rt_slam_info:
+      received: null
+      measured_rate_hz: null
+
+motion_actions:
+  remote_controller_mapping_version: null
+  get_action_list_raw_output_path: null
+  get_mimic_motion_raw_output_path: null
+  builtin_full_body_dance_available: null
+  selected_dance_method: null  # builtin 或 custom_policy，未验证前保持 null。
+
+network_validation:
+  operator_pc_ip: null
+  subnet_mask: null
+  pc_to_pc2_ping_ok: null
+  pc2_to_motion_pc_ping_ok: null
+  pc2_to_lidar_ping_ok: null
+  multicast_dds_ok: null
+  local_web_port: 8080
+  port_conflict_checked: null
+
+safety:
+  remote_emergency_damp_tested: null
+  overhead_fall_arrest_available: null
+  protective_mats_available: null
+  spotter_count_available: null
+  low_level_command_test_authorized: null
+  responsible_operator: null
+  real_stair_test_approved: null
+
+evidence:
+  service_status_screenshot_path: null
+  firmware_screenshot_path: null
+  topic_probe_log_path: null
+  flat_walk_bag_or_log_path: null
+  notes: null

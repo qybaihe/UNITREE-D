@@ -1,0 +1,176 @@
+schema_version: 1
+status: incomplete
+units:
+  length: m
+  angle: rad
+
+# 约定：所有 null 都表示尚未现场测量或确认。
+# 实施人员必须用实测值替换，不得从照片、示意图或仿真场景推断。
+
+course:
+  name: null
+  survey_date: null
+  survey_operator: null
+  coordinate_frame:
+    name: course
+    origin_definition: robot_start_ground_projection
+    x_axis: initial_robot_forward
+    y_axis: initial_robot_left
+    z_axis: opposite_gravity
+
+  start_pose:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+    placement_repeatability_target: null
+    physical_start_marks_description: null
+
+  approach:
+    centerline_start_x: 0.0
+    centerline_end_x: null
+    usable_width: null
+    ceiling_clearance: null
+    left_clearance: null
+    right_clearance: null
+    surface_material: null
+    surface_condition: null
+    estimated_friction_coefficient: null
+
+  upstairs:
+    start_x: null
+    center_y: null
+    direction_yaw: null
+    step_count: null
+    usable_width: null
+    handrail_left:
+      present: null
+      nearest_clearance: null
+    handrail_right:
+      present: null
+      nearest_clearance: null
+    steps:
+      # 按真实级数复制条目；rise 为相对上一踏面的正高度。
+      - index: 1
+        front_edge_x: null
+        rise: null
+        tread_depth: null
+        tread_width: null
+        edge_rounding_radius: null
+        nosing_overhang: null
+        surface_material: null
+        surface_condition: null
+    total_rise: null
+    landing_edge_x: null
+
+  upper_platform:
+    start_x: null
+    end_x: null
+    center_y: null
+    width: null
+    elevation: null
+    left_clearance: null
+    right_clearance: null
+    surface_material: null
+    glass_or_reflective_surfaces:
+      present: true
+      description: null
+
+  downstairs:
+    start_x: null
+    center_y: null
+    direction_yaw: null
+    step_count: null
+    usable_width: null
+    steps:
+      # 按真实级数复制条目；drop 为相对上一踏面的正下降量。
+      - index: 1
+        front_edge_x: null
+        drop: null
+        tread_depth: null
+        tread_width: null
+        edge_rounding_radius: null
+        nosing_overhang: null
+        surface_material: null
+        surface_condition: null
+    total_drop: null
+    lower_floor_edge_x: null
+
+  exit_path:
+    start_x: null
+    end_x: null
+    usable_width: null
+    surface_material: null
+    left_clearance: null
+    right_clearance: null
+
+  dance_zone:
+    center_x: null
+    center_y: null
+    floor_elevation: null
+    clear_radius: null
+    clear_height: null
+    surface_material: null
+    audience_or_operator_min_distance: null
+
+route:
+  centerline_points:
+    # 使用 course 坐标系，按真实路径补充全部折点。
+    - {x: 0.0, y: 0.0, z: 0.0}
+    - {x: null, y: null, z: null}
+  phases:
+    - {id: IDLE, start_s: null, end_s: null}
+    - {id: APPROACH, start_s: null, end_s: null}
+    - {id: ASCEND, start_s: null, end_s: null}
+    - {id: PLATFORM, start_s: null, end_s: null}
+    - {id: DESCEND, start_s: null, end_s: null}
+    - {id: EXIT, start_s: null, end_s: null}
+    - {id: DANCE, start_s: null, end_s: null}
+    - {id: DONE, start_s: null, end_s: null}
+
+localization_landmarks:
+  april_tags:
+    enabled: null
+    family: tag36h11
+    default_tag_size: null
+    tags:
+      # 建议起点、上层平台和终点各至少一组；不要直接贴在玻璃上。
+      - id: null
+        role: start_correction
+        size: null
+        pose_course: {x: null, y: null, z: null, roll: null, pitch: null, yaw: null}
+        mounting_surface: null
+      - id: null
+        role: platform_correction
+        size: null
+        pose_course: {x: null, y: null, z: null, roll: null, pitch: null, yaw: null}
+        mounting_surface: null
+      - id: null
+        role: finish_correction
+        size: null
+        pose_course: {x: null, y: null, z: null, roll: null, pitch: null, yaw: null}
+        mounting_surface: null
+
+  external_cameras:
+    enabled: false
+    cameras: []
+
+safety_geometry:
+  overhead_fall_arrest_anchor:
+    available: null
+    rated_load: null
+    position_course: {x: null, y: null, z: null}
+    usable_travel_start_x: null
+    usable_travel_end_x: null
+  protective_mats:
+    description: null
+  emergency_access_path:
+    description: null
+  exclusion_zone_polygon: []
+
+survey_validation:
+  total_upstairs_rise_matches_platform_elevation: null
+  total_downstairs_drop_matches_elevation_difference: null
+  repeated_measurement_max_difference: null
+  photos_or_drawings_path: null
+  signed_off_by: null
