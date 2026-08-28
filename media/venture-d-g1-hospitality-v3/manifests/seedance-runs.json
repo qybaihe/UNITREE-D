@@ -1,0 +1,15 @@
+{
+  "submitted_at": "2026-08-28T21:42:41+08:00",
+  "endpoint": "https://ark-i18n-tt.tiktok-row.net/api/v3/contents/generations/tasks",
+  "tasks": [
+    {"clip":"C01","task_id":"cgt-20260828134158-kgmnj","status":"succeeded","seed":76497,"request_id":"021787924518560fdbddc5500041546ff2c000000000069c62def","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C02","task_id":"cgt-20260828134223-k9r7m","status":"succeeded","seed":79027,"request_id":"021787924543701fdbddc5500041546ff2c000000000069bfcf39","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C03","task_id":"cgt-20260828134226-t9j2m","status":"succeeded","seed":81503,"request_id":"021787924546253fdbddc550004133aff2a000000000043e37811","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C04","task_id":"cgt-20260828134227-6zlnn","status":"succeeded","seed":88648,"request_id":"021787924547825fdbddc5500040600ff19000000000056c7bf39","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C05","task_id":"cgt-20260828134231-8zszr","status":"succeeded","seed":96134,"request_id":"021787924551987fdbddc550004133aff2a000000000043493724","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C06","task_id":"cgt-20260828134235-6svzr","status":"succeeded","seed":38764,"request_id":"021787924555085fdbddc5500040504ff260000000000d1e09c84","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C07","task_id":"cgt-20260828134236-wd4fd","status":"succeeded","seed":51794,"request_id":"021787924556500fdbddc5500040600ff1900000000005671f03c","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C08","task_id":"cgt-20260828134238-5skpg","status":"succeeded","seed":22896,"request_id":"021787924558964fdbddc5500041546ff2c000000000069154af3","resolution":"720p","fps":24,"duration":5},
+    {"clip":"C09","task_id":"cgt-20260828134241-vdndm","status":"succeeded","seed":6294,"request_id":"021787924561307fdbddc5500041546ff2c0000000000698613df","resolution":"720p","fps":24,"duration":5}
+  ]
+}

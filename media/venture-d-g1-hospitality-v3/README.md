@@ -6,6 +6,8 @@
 
 ## 先看这些
 
+- `video/venture-d-g1-hospitality-v3-brand.mp4`：推荐审片版，75 秒，含中文旁白、原创氛围声、中文软字幕和品牌片尾。
+- `video/venture-d-g1-hospitality-v3-clean.mp4`：75 秒无音轨母版，便于继续调色、配音或改字幕。
 - `docs/creative-treatment.md`：创意定位、节奏、文案气质与视觉规则。
 - `docs/narration-and-shotlist.md`：75 秒母版的逐秒镜头、旁白、字幕和音效规划。
 - `manifests/seedance-v3.json`：9 个 Seedance 任务的首尾帧、提示词和生成参数。
@@ -17,15 +19,18 @@
 ```text
 venture-d-g1-hospitality-v3/
 ├── README.md
-├── clips/                         # Seedance 原始片段
-├── video/                         # 最终横屏成片
+├── audio/                         # 中文旁白与原创科技氛围声
+├── clips/                         # C01–C09 Seedance 原始片段及 QA 抽帧
+├── video/                         # 75 秒 1080p 横屏成片
 ├── subtitles/                     # 旁白与字幕
 ├── manifests/
 │   └── seedance-v3.json
 ├── docs/
 │   ├── creative-treatment.md
 │   ├── imagegen-prompts.md
-│   └── narration-and-shotlist.md
+│   ├── narration-and-shotlist.md
+│   ├── qa-report.md
+│   └── SHA256SUMS
 └── images/
     ├── keyframes/                 # K00–K09，相邻片段共享边界帧
     ├── technical/                 # 数字沙盘、MuJoCo 与轨迹插片
@@ -46,4 +51,13 @@ venture-d-g1-hospitality-v3/
 ## 品牌写法
 
 中文统一写作“火星 VentureD 餐厅”；英文画面字标使用 `VENTURE D`。不再使用 “Winter D”。
+
+## 成片规格
+
+- 画面：H.264，1920 × 1080，24 fps，16:9，75.00 秒。
+- 品牌版音频：AAC，48 kHz，立体声；综合响度约 −13.9 LUFS，真峰值约 −1.4 dBFS。
+- 字幕：MP4 内嵌 `mov_text` 中文软字幕，并保留独立 SRT。
+- 原始 Seedance 片段：C01–C09，均为 1280 × 720、24 fps、约 5.06 秒，保留模型原生音轨。
+
+完整质检结论见 `docs/qa-report.md`；主要文件校验值见 `docs/SHA256SUMS`。
 
