@@ -51,6 +51,7 @@ public:
         // Start From State_Passive
         currentState = states[0];
         currentState->enter();
+        current_state_id_.store(currentState->getState());
 
         fsm_thread_ = std::make_shared<unitree::common::RecurrentThread>(
             "FSM", 0, this->dt * 1e6, &CtrlFSM::run_, this);
@@ -74,6 +75,11 @@ public:
     void request_state(int state_id)
     {
         requested_state_.store(state_id);
+    }
+
+    int current_state_id() const
+    {
+        return current_state_id_.load();
     }
     
     ~CtrlFSM()
@@ -120,6 +126,7 @@ private:
                     currentState->exit();
                     currentState = state;
                     currentState->enter();
+                    current_state_id_.store(currentState->getState());
                     break;
                 }
             }
@@ -129,4 +136,5 @@ private:
     std::shared_ptr<BaseState> currentState;
     unitree::common::RecurrentThreadPtr fsm_thread_;
     std::atomic<int> requested_state_ {0};
+    std::atomic<int> current_state_id_ {0};
 };

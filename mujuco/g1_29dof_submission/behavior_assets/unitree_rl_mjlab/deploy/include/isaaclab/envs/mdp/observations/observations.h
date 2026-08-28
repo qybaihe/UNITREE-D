@@ -115,9 +115,10 @@ REGISTER_OBSERVATION(velocity_commands)
     const auto cfg = env->cfg["commands"]["base_velocity"]["ranges"];
 
     if(param::use_fixed_velocity_command) {
-        obs[0] = std::clamp(param::fixed_velocity_command[0], cfg["lin_vel_x"][0].as<float>(), cfg["lin_vel_x"][1].as<float>());
-        obs[1] = std::clamp(param::fixed_velocity_command[1], cfg["lin_vel_y"][0].as<float>(), cfg["lin_vel_y"][1].as<float>());
-        obs[2] = std::clamp(param::fixed_velocity_command[2], cfg["ang_vel_z"][0].as<float>(), cfg["ang_vel_z"][1].as<float>());
+        const auto command = param::get_velocity_command();
+        obs[0] = std::clamp(command[0], cfg["lin_vel_x"][0].as<float>(), cfg["lin_vel_x"][1].as<float>());
+        obs[1] = std::clamp(command[1], cfg["lin_vel_y"][0].as<float>(), cfg["lin_vel_y"][1].as<float>());
+        obs[2] = std::clamp(command[2], cfg["ang_vel_z"][0].as<float>(), cfg["ang_vel_z"][1].as<float>());
     } else {
         auto & joystick = env->robot->data.joystick;
         obs[0] = std::clamp(joystick->ly(), cfg["lin_vel_x"][0].as<float>(), cfg["lin_vel_x"][1].as<float>());

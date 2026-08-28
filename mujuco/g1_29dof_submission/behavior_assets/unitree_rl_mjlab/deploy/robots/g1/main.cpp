@@ -3,6 +3,7 @@
 #include "FSM/State_FixStand.h"
 #include "FSM/State_RLBase.h"
 #include "State_Mimic.h"
+#include "ContinuousDemo.h"
 #include <cstdlib>
 #include <unordered_map>
 
@@ -55,6 +56,25 @@ int main(int argc, char** argv)
     // Initialize FSM
     auto fsm = std::make_unique<CtrlFSM>(param::config["FSM"]);
     fsm->start();
+
+    if(param::auto_state == "mission") {
+        int result = 0;
+        try {
+            ContinuousDemo mission(*fsm);
+            mission.run();
+        } catch(const std::exception& error) {
+            spdlog::error("[mission] ABORT: {}", error.what());
+            param::set_velocity_command({0, 0, 0});
+            fsm->request_state(1);
+            usleep(100000);
+            result = 5;
+        }
+        // The launcher owns the matching simulator and stops it immediately.
+        spdlog::shutdown();
+        std::cout.flush();
+        std::cerr.flush();
+        std::_Exit(result);
+    }
 
     if(param::auto_state != "") {
         const std::unordered_map<std::string, int> auto_states {

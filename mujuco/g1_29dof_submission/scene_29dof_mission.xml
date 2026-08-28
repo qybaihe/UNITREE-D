@@ -1,0 +1,39 @@
+<mujoco model="G1 29DoF | WALK - STEP - WALK - DANCE">
+  <include file="g1_29dof.xml"/>
+  <statistic center="2.5 0 0.65" extent="4.2"/>
+  <visual>
+    <headlight diffuse="0.7 0.7 0.7" ambient="0.35 0.35 0.35" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.12 0.18 0.26 1"/>
+    <global azimuth="75" elevation="-20"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.22 0.32 0.46" rgb2="0.05 0.08 0.12" width="512" height="3072"/>
+    <texture type="2d" name="mission_grid" builtin="checker" mark="edge"
+      rgb1="0.19 0.23 0.28" rgb2="0.14 0.18 0.23" markrgb="0.35 0.40 0.46" width="512" height="512"/>
+    <material name="mission_floor" texture="mission_grid" texuniform="true" texrepeat="2 2" reflectance="0.08"/>
+    <material name="walk_blue" rgba="0.12 0.48 0.72 1"/>
+    <material name="step_amber" rgba="0.96 0.58 0.12 1"/>
+    <material name="walk_teal" rgba="0.10 0.65 0.56 1"/>
+    <material name="dance_purple" rgba="0.48 0.32 0.70 1"/>
+  </asset>
+  <worldbody>
+    <light pos="2.5 -2 5" dir="0.1 0.2 -1" directional="true"/>
+    <geom name="floor" type="plane" size="0 0 0.05" material="mission_floor" friction="0.9 0.005 0.0001"/>
+
+    <!-- One physical 3.5-cm step, 60-cm long. Same rise as the verified stairs scene. -->
+    <geom name="mission_step" type="box" pos="2.30 0 0.0175" size="0.30 1.20 0.0175"
+      material="step_amber" friction="0.9 0.005 0.0001"/>
+
+    <!-- Flat markings are visual only; the plane remains the contact surface. -->
+    <geom name="walk_in_marking" type="box" pos="0.65 0 0.001" size="1.0 0.72 0.001"
+      material="walk_blue" contype="0" conaffinity="0"/>
+    <geom name="walk_out_marking" type="box" pos="3.10 0 0.001" size="0.45 0.72 0.001"
+      material="walk_teal" contype="0" conaffinity="0"/>
+    <geom name="dance_marking" type="cylinder" pos="4.65 0 0.001" size="1.05 0.001"
+      material="dance_purple" contype="0" conaffinity="0"/>
+    <geom name="start_line" type="box" pos="0 -0.01 0.004" size="0.025 0.72 0.001"
+      rgba="0.82 0.91 0.98 1" contype="0" conaffinity="0"/>
+    <geom name="end_line" type="box" pos="3.10 0 0.004" size="0.025 0.72 0.001"
+      rgba="0.82 0.98 0.92 1" contype="0" conaffinity="0"/>
+  </worldbody>
+</mujoco>

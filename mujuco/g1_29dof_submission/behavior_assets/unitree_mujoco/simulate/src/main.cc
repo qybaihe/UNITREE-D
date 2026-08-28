@@ -25,6 +25,8 @@
 #include <cstring>
 #include <iostream>
 #include <iomanip>
+#include <fstream>
+#include <sstream>
 #include <memory>
 #include <mutex>
 #include <new>
@@ -334,6 +336,8 @@ namespace
     double next_telemetry_time = 0.0;
     bool band_ramp_started = false;
     bool band_ramp_completed = false;
+    bool snapshot_requested = false;
+    double next_mission_display_time = 0.0;
 
     // ChannelFactory::Instance()->Init(0);
     // UnitreeDds ud(d);
@@ -557,6 +561,9 @@ namespace
                   const int right_foot_body = mj_name2id(m, mjOBJ_BODY, "right_ankle_roll_link");
                   bool left_contact = false;
                   bool right_contact = false;
+                  bool left_step_contact = false;
+                  bool right_step_contact = false;
+                  const int step_geom = mj_name2id(m, mjOBJ_GEOM, "mission_step");
                   for (int contact_index = 0; contact_index < d->ncon; ++contact_index)
                   {
                     const mjContact &contact = d->contact[contact_index];
@@ -564,6 +571,16 @@ namespace
                     const int body2 = m->geom_bodyid[contact.geom2];
                     left_contact = left_contact || body1 == left_foot_body || body2 == left_foot_body;
                     right_contact = right_contact || body1 == right_foot_body || body2 == right_foot_body;
+                    if (step_geom >= 0 && (contact.geom1 == step_geom || contact.geom2 == step_geom))
+                    {
+                      mjtNum contact_force[6] = {};
+                      mj_contactForce(m, d, contact_index, contact_force);
+                      if (contact_force[0] > 1.0)
+                      {
+                        left_step_contact = left_step_contact || body1 == left_foot_body || body2 == left_foot_body;
+                        right_step_contact = right_step_contact || body1 == right_foot_body || body2 == right_foot_body;
+                      }
+                    }
                   }
                   std::cout << std::fixed << std::setprecision(4)
                             << "[telemetry] t=" << d->time
@@ -579,6 +596,9 @@ namespace
                             << " vz=" << d->qvel[2]
                             << " left_contact=" << static_cast<int>(left_contact)
                             << " right_contact=" << static_cast<int>(right_contact)
+                            << " left_step_contact=" << static_cast<int>(left_step_contact)
+                            << " right_step_contact=" << static_cast<int>(right_step_contact)
+                            << " band_enabled=" << static_cast<int>(param::config.enable_elastic_band == 1 && elastic_band.enable_)
                             << std::endl;
                   next_telemetry_time = d->time + param::config.telemetry_interval;
                 }
@@ -595,6 +615,35 @@ namespace
             if (stepped)
             {
               sim.AddToHistory();
+              if (!param::config.mission_status_file.empty() && d->time >= next_mission_display_time)
+              {
+                std::ifstream status(param::config.mission_status_file);
+                std::string phase;
+                std::getline(status, phase);
+                if (phase.empty()) phase = "CONNECTING";
+                int expected = 0;
+                if (sim.newtextrequest.compare_exchange_strong(expected, 2))
+                {
+                  std::ostringstream info;
+                  info << "PHASE: " << phase << "\n"
+                       << "Walk -> Step traversal -> Walk -> Official dance\n"
+                       << std::fixed << std::setprecision(2)
+                       << "t = " << d->time << " s    x = " << d->qpos[0] << " m\n"
+                       << "3.5 cm step | stock 29 body DoF | SIMULATION ONLY";
+                  sim.user_texts_new_.clear();
+                  sim.user_texts_new_.emplace_back(mjFONT_NORMAL, mjGRID_TOPLEFT,
+                    "G1 CONTINUOUS MISSION", info.str());
+                  sim.newtextrequest.store(1);
+                }
+                next_mission_display_time = d->time + 0.1;
+              }
+              if (!snapshot_requested && param::config.snapshot_time > 0.0 &&
+                  d->time >= param::config.snapshot_time)
+              {
+                snapshot_requested = true;
+                if (!std::filesystem::exists("screenshot.png")) sim.screenshotrequest.store(1);
+                else std::cout << "Skipped snapshot: screenshot.png already exists" << std::endl;
+              }
             }
           }
 
@@ -777,6 +826,13 @@ int main(int argc, char **argv)
   auto sim = std::make_unique<mj::Simulate>(
     std::make_unique<mj::GlfwAdapter>(),
     &cam, &opt, &pert, /* is_passive = */ false);
+  if (!param::config.mission_status_file.empty())
+  {
+    sim->ui0_enable = 0;
+    sim->ui1_enable = 0;
+    sim->info = 0;
+    glfwSetWindowSize(static_cast<mj::GlfwAdapter*>(sim->platform_ui.get())->window_, 1400, 820);
+  }
 
   std::thread unitree_thread(UnitreeSdk2BridgeThread, nullptr);
 

@@ -9,6 +9,7 @@
 | 上台阶 | 同一官方 velocity policy + 本项目定义的四级 MuJoCo 台阶 | 已实测；不是官方“台阶专用策略” |
 | 下台阶 | `unitree_rl_lab` velocity policy + 本项目定义的四级下降场景，`0.35 m/s` | 已实测；吊带释放后完成 14 cm 下降 |
 | 跳舞 | `unitree_rl_mjlab` 提交的 `dance1_subject2` policy/motion | 已实测 |
+| 连续综合任务 | 一个场景中：走路 → 3.5 cm 台阶跨越 → 走路 → 12 秒官方舞蹈 | 修订版连续三轮整段实测通过；不重置、不宣称腾空跳跃 |
 | 挥手/打招呼 | 不实现 | 筛选范围内没有独立官方资产，遵守“不自制”约束 |
 
 机器人必须使用 `g1_29dof.xml`：双腿 12 + 腰 3 + 双臂 14 = 29 个机身执行关节，不包含灵巧手或任何手指自由度。
@@ -38,7 +39,8 @@
 3. [官方仓库下载、依赖与编译顺序](docs/02_build_from_source.md)
 4. [逐仓库、逐文件源码改造规格](docs/03_source_change_spec.md)
 5. [手动运行、验收和故障排查](docs/04_run_acceptance_troubleshooting.md)
-6. [给目标 Mac AI 的执行清单](docs/AI_HANDOFF.md)
+6. [单场景连续任务：源码、手动运行与验收](docs/05_continuous_mission.md)
+7. [给目标 Mac AI 的执行清单](docs/AI_HANDOFF.md)
 
 ## 重要边界
 

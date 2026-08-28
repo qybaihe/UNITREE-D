@@ -67,6 +67,8 @@ inline struct SimulationConfig
     double band_ramp_duration = 0.0;
     double auto_release_band_after = 0.0;
     double telemetry_interval = 0.0;
+    std::filesystem::path mission_status_file;
+    double snapshot_time = 0.0;
 
     void load_from_yaml(const std::string &filename)
     {
@@ -117,6 +119,8 @@ inline po::variables_map helper(int argc, char** argv)
         ("band_ramp_duration", po::value<double>(&config.band_ramp_duration), "Band-length ramp duration in simulation seconds")
         ("auto_release_band", po::value<double>(&config.auto_release_band_after), "Disable the elastic band after N simulation seconds")
         ("telemetry_interval", po::value<double>(&config.telemetry_interval), "Print base pose/velocity every N simulation seconds")
+        ("mission_status_file", po::value<std::filesystem::path>(&config.mission_status_file), "Read mission display phase from a local status file (visual only)")
+        ("snapshot_time", po::value<double>(&config.snapshot_time), "Save screenshot.png once after this simulation time; 0 disables")
     ;
 
     po::variables_map vm;
@@ -156,6 +160,10 @@ inline po::variables_map helper(int argc, char** argv)
     if (!std::isfinite(config.telemetry_interval) || config.telemetry_interval < 0.0)
     {
         throw po::validation_error(po::validation_error::invalid_option_value, "telemetry_interval");
+    }
+    if (!std::isfinite(config.snapshot_time) || config.snapshot_time < 0.0)
+    {
+        throw po::validation_error(po::validation_error::invalid_option_value, "snapshot_time");
     }
     
     if (vm.count("help"))

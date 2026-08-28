@@ -17,6 +17,7 @@
 #include <iomanip>
 #include <array>
 #include <cmath>
+#include <mutex>
 
 /* ---------- logger ---------- */
 namespace spdlog
@@ -49,8 +50,23 @@ inline int domain_id = 1;
 inline bool simulation_only = false;
 inline std::string auto_state;
 inline std::array<float, 3> fixed_velocity_command {0.0f, 0.0f, 0.0f};
+inline std::mutex fixed_velocity_mutex;
 inline bool use_fixed_velocity_command = false;
 inline double auto_duration = 0.0;
+inline bool hold_after_mission = false;
+inline std::filesystem::path mission_status_file;
+
+inline std::array<float, 3> get_velocity_command()
+{
+    std::lock_guard<std::mutex> lock(fixed_velocity_mutex);
+    return fixed_velocity_command;
+}
+
+inline void set_velocity_command(const std::array<float, 3>& command)
+{
+    std::lock_guard<std::mutex> lock(fixed_velocity_mutex);
+    fixed_velocity_command = command;
+}
 
 inline std::filesystem::path get_bin_path() {
     std::vector<char> path(1024);
@@ -140,11 +156,13 @@ inline po::variables_map helper(int argc, char** argv)
         ("network,n", po::value<std::string>()->default_value("lo"), "dds network interface")
         ("domain-id", po::value<int>()->default_value(1), "DDS domain id")
         ("simulation-only", po::bool_switch()->default_value(false), "require loopback-only DDS for automated playback")
-        ("auto-state", po::value<std::string>()->default_value(""), "automated state: velocity or dance")
+        ("auto-state", po::value<std::string>()->default_value(""), "automated state: velocity, dance, or mission")
         ("cmd-x", po::value<float>()->default_value(0.0f), "fixed forward velocity command in m/s")
         ("cmd-y", po::value<float>()->default_value(0.0f), "fixed lateral velocity command in m/s")
         ("cmd-yaw", po::value<float>()->default_value(0.0f), "fixed yaw-rate command in rad/s")
         ("duration", po::value<double>()->default_value(0.0), "automated state duration in seconds; 0 runs until interrupted")
+        ("hold-after", po::bool_switch()->default_value(false), "mission only: keep balancing after the dance until the simulator closes")
+        ("mission-status-file", po::value<std::filesystem::path>(), "optional mission phase file for the simulator display")
         ;
 
     po::variables_map vm;
@@ -160,7 +178,9 @@ inline po::variables_map helper(int argc, char** argv)
         vm["cmd-yaw"].as<float>()
     };
     auto_duration = vm["duration"].as<double>();
-    use_fixed_velocity_command = auto_state == "velocity";
+    hold_after_mission = vm["hold-after"].as<bool>();
+    if (vm.count("mission-status-file")) mission_status_file = vm["mission-status-file"].as<std::filesystem::path>();
+    use_fixed_velocity_command = auto_state == "velocity" || auto_state == "mission";
 
     if(domain_id < 0 || domain_id > 232) {
         throw po::validation_error(po::validation_error::invalid_option_value, "domain-id");
@@ -173,7 +193,7 @@ inline po::variables_map helper(int argc, char** argv)
             throw po::validation_error(po::validation_error::invalid_option_value, "velocity command");
         }
     }
-    if(auto_state != "" && auto_state != "velocity" && auto_state != "dance") {
+    if(auto_state != "" && auto_state != "velocity" && auto_state != "dance" && auto_state != "mission") {
         throw po::validation_error(po::validation_error::invalid_option_value, "auto-state");
     }
     if(auto_state != "" && !simulation_only) {
@@ -181,6 +201,15 @@ inline po::variables_map helper(int argc, char** argv)
     }
     if(simulation_only && (vm["network"].as<std::string>() != "lo" || domain_id != 1)) {
         throw po::error("--simulation-only requires --network lo --domain-id 1");
+    }
+    if(hold_after_mission && auto_state != "mission") {
+        throw po::error("--hold-after is only valid for --auto-state mission");
+    }
+    if(!mission_status_file.empty() && auto_state != "mission") {
+        throw po::error("--mission-status-file is only valid for --auto-state mission");
+    }
+    if(auto_state == "mission" && auto_duration > 30.0) {
+        throw po::error("mission dance duration must be at most 30 seconds (0 selects 12 seconds)");
     }
 
     if (vm.count("help"))
