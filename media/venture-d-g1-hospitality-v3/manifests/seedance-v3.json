@@ -1,0 +1,74 @@
+{
+  "project": "Mars VentureD x Unitree G1 Hospitality v3",
+  "model": "ep-20260623073342-2cwrv",
+  "ratio": "16:9",
+  "duration": 5,
+  "generate_audio": true,
+  "base_raw_url": "https://raw.githubusercontent.com/qybaihe/UNITREE-D/main/media/venture-d-g1-hospitality-v3/images/keyframes",
+  "global_constraints": "Premium photorealistic 16:9 restaurant commercial. Preserve exactly the supplied first and last frames: one compact Unitree G1, the same five adult Chinese guests, the same clothing and faces, one tan soft travel bag, one passive rear basket and the same Mars VentureD space. Robot arms/end effectors remain empty and never touch luggage, food or people. No new people, luggage, robot, props, text, logo, subtitle, UI, duplicated anatomy or scene cut. Physically plausible motion, stable camera, no morphing.",
+  "tasks": [
+    {
+      "id": "C01",
+      "name": "arrival_to_greeting",
+      "first_frame": "K00_arrival_wide.png",
+      "last_frame": "K01_greeting_master.png",
+      "prompt": "A single continuous slow dolly crosses the restaurant threshold. Exactly five guests take two calm steps into the warm lobby and naturally turn toward the waiting compact Unitree G1. The robot remains in place and slowly raises one empty arm into the final welcoming gesture; its other arm stays relaxed. The tan bag remains in the sand-jacket man's human hand and the rear basket stays empty. Preserve identities, wardrobe, architecture and warm obsidian-copper lighting. No dialogue, only subtle door, footsteps and room ambience."
+    },
+    {
+      "id": "C02",
+      "name": "greeting_to_guest_loading",
+      "first_frame": "K01_greeting_master.png",
+      "last_frame": "K02_guest_loads_bag.png",
+      "prompt": "One continuous restrained camera arc around the Unitree G1. After the welcome, the sand-jacket man and only he walks behind the robot and begins lowering the single tan soft bag into the passive rear basket with both human hands. The robot lowers its empty welcoming arm and stands completely clear of the bag; both robot arms stay empty. The other four guests remain together and watch. Finish exactly at the supplied half-loaded-bag frame. Soft footsteps and fabric/basket ambience, no spoken words."
+    },
+    {
+      "id": "C03",
+      "name": "loading_to_route_gesture",
+      "first_frame": "K02_guest_loads_bag.png",
+      "last_frame": "K03_route_gesture.png",
+      "prompt": "The human man gently releases the single bag after it settles fully inside the rear basket, then steps back with empty hands. The Unitree G1 never touches the bag. It turns its helmet toward the corridor, extends one empty arm in a clear route-guidance gesture and takes one small stable first step. Exactly five guests begin following in the same order. Smooth side tracking, no cut, no object morphing, low amber floor light guides the motion."
+    },
+    {
+      "id": "C04",
+      "name": "route_to_staircase",
+      "first_frame": "K03_route_gesture.png",
+      "last_frame": "K04_stair_ascent_start.png",
+      "prompt": "Continuous forward tracking follows the Unitree G1 and five guests around one architectural corner as the elegant staircase is revealed. The robot leads at walking pace with both arms empty; its route arm gradually returns to a natural balance position. The single tan bag remains stable inside the rear basket without bouncing or duplicating. End as G1 cautiously places one foot on the first wide illuminated stair and the five guests arrive behind. No teleport, no cut, no robot handling luggage."
+    },
+    {
+      "id": "C05",
+      "name": "staircase_to_second_floor",
+      "first_frame": "K04_stair_ascent_start.png",
+      "last_frame": "K05_second_floor_corridor.png",
+      "prompt": "A physically plausible concept-demo stair ascent. Camera glides upward beside the wide staircase while the compact Unitree G1 climbs with slow measured alternating steps, upright torso and both empty arms slightly out for balance. The rear basket and its one tan bag remain securely fixed. Exactly five guests follow at a safe distance using normal human steps. Arrive smoothly at the second-floor landing and transition into the final corridor guidance pose, without jumps, rail contact, cuts or anatomy changes."
+    },
+    {
+      "id": "C06",
+      "name": "corridor_to_guest_unloading",
+      "first_frame": "K05_second_floor_corridor.png",
+      "last_frame": "K06_guest_unloads_bag.png",
+      "prompt": "The camera tracks with the same group down the short second-floor corridor into the open private-room doorway. Unitree G1 leads, then steps safely to the side and lowers both empty arms. The sand-jacket man approaches the rear basket, removes the only tan bag with both human hands and sets it onto the nearby walnut luggage bench. Robot does not touch the man, bag, basket or bench. The other four guests enter the room naturally. End exactly on the supplied bag-on-bench composition, no extra people or luggage."
+    },
+    {
+      "id": "C07",
+      "name": "room_arrival_to_birthday_reveal",
+      "first_frame": "K06_guest_unloads_bag.png",
+      "last_frame": "K07_birthday_reveal.png",
+      "prompt": "Within the same private room, use an elegant slow camera move and subtle temporal compression: the man releases the bag on the luggage bench, all five guests gather around the round table, and the compact Unitree G1 remains to the side with empty arms. A small cake is already on the table and a single candle gently brightens as warm red-gold Mars halo lighting fades up, indicating a reservation-triggered birthday welcome. Do not show face scanning, staff or anyone carrying cake. Bag stays untouched on the bench."
+    },
+    {
+      "id": "C08",
+      "name": "birthday_reveal_to_dance",
+      "first_frame": "K07_birthday_reveal.png",
+      "last_frame": "K08_birthday_dance_hero.png",
+      "prompt": "The Unitree G1 takes two small balanced side steps into the open floor and begins a refined birthday dance: knees flex slightly, both empty arms sweep outward in a smooth symmetrical arc, feet remain grounded and motion stays physically plausible. Exactly five guests turn and lightly applaud; cake stays centered on the table and the single tan bag remains on the bench. Camera eases lower into the final hero angle. Warm rhythmic room ambience, no robot speech, no props in robot hands."
+    },
+    {
+      "id": "C09",
+      "name": "dance_to_brand_tableau",
+      "first_frame": "K08_birthday_dance_hero.png",
+      "last_frame": "K09_brand_tableau.png",
+      "prompt": "Complete the short dance with one controlled weight shift, then smoothly decelerate into the calm final brand pose. Unitree G1 brings one empty arm into a gentle open welcome while the other lowers; both feet settle firmly. The five guests finish their light applause and relax around the table. Cake and tan bag remain exactly where they are. Camera makes a subtle premium dolly back to create clean negative space for later typography. No generated text, no object motion, no extra subjects."
+    }
+  ]
+}
